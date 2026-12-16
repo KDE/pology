@@ -1,0 +1,1637 @@
+# Annex state (EA) after Kabyle prepositions (auto-extracted from apertium-kab)
+# Protects N_INV and excludes homographs of non-noun POS.
+# License: GPLv3
+
+addFilterHook name="remove/remove-accel-msg-greedy" on="msg"
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ababat\b]i
+id="kab-ea-0001"
+hint="Addad amaruz (EA) : sseqdec « ubabat » deg umkan n « ababat » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ibugas\b]i
+id="kab-ea-0002"
+hint="Addad amaruz (EA) : sseqdec « yibugas » deg umkan n « ibugas » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abagus\b]i
+id="kab-ea-0003"
+hint="Addad amaruz (EA) : sseqdec « ubagus » deg umkan n « abagus » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abaḥan\b]i
+id="kab-ea-0004"
+hint="Addad amaruz (EA) : sseqdec « ubaḥan » deg umkan n « abaḥan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abbu\b]i
+id="kab-ea-0005"
+hint="Addad amaruz (EA) : sseqdec « wabbu » deg umkan n « abbu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abeckiḍ\b]i
+id="kab-ea-0006"
+hint="Addad amaruz (EA) : sseqdec « ubeckiḍ » deg umkan n « abeckiḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abeddel\b]i
+id="kab-ea-0007"
+hint="Addad amaruz (EA) : sseqdec « ubeddel » deg umkan n « abeddel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abeqqa\b]i
+id="kab-ea-0008"
+hint="Addad amaruz (EA) : sseqdec « ubeqqa » deg umkan n « abeqqa » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iberkanen\b]i
+id="kab-ea-0009"
+hint="Addad amaruz (EA) : sseqdec « yiberkanen » deg umkan n « iberkanen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aberkan\b]i
+id="kab-ea-0010"
+hint="Addad amaruz (EA) : sseqdec « uberkan » deg umkan n « aberkan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iberdan\b]i
+id="kab-ea-0011"
+hint="Addad amaruz (EA) : sseqdec « yiberdan » deg umkan n « iberdan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abrid\b]i
+id="kab-ea-0012"
+hint="Addad amaruz (EA) : sseqdec « ubrid » deg umkan n « abrid » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abugaṭu\b]i
+id="kab-ea-0013"
+hint="Addad amaruz (EA) : sseqdec « ubugaṭu » deg umkan n « abugaṭu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+abuqal\b]i
+id="kab-ea-0014"
+hint="Addad amaruz (EA) : sseqdec « ubuqal » deg umkan n « abuqal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+acapun\b]i
+id="kab-ea-0015"
+hint="Addad amaruz (EA) : sseqdec « ucapun » deg umkan n « acapun » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+acebbub\b]i
+id="kab-ea-0016"
+hint="Addad amaruz (EA) : sseqdec « ucebbub » deg umkan n « acebbub » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+acebḥan\b]i
+id="kab-ea-0017"
+hint="Addad amaruz (EA) : sseqdec « ucebḥan » deg umkan n « acebḥan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+acekkuḥ\b]i
+id="kab-ea-0018"
+hint="Addad amaruz (EA) : sseqdec « ucekkuḥ » deg umkan n « acekkuḥ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+acengu\b]i
+id="kab-ea-0019"
+hint="Addad amaruz (EA) : sseqdec « ucengu » deg umkan n « acengu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+acennay\b]i
+id="kab-ea-0020"
+hint="Addad amaruz (EA) : sseqdec « ucennay » deg umkan n « acennay » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adabu\b]i
+id="kab-ea-0021"
+hint="Addad amaruz (EA) : sseqdec « udabu » deg umkan n « adabu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+addal\b]i
+id="kab-ea-0022"
+hint="Addad amaruz (EA) : sseqdec « uddal » deg umkan n « addal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adeg\b]i
+id="kab-ea-0023"
+hint="Addad amaruz (EA) : sseqdec « wadeg » deg umkan n « adeg » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aderɣal\b]i
+id="kab-ea-0024"
+hint="Addad amaruz (EA) : sseqdec « uderɣal » deg umkan n « aderɣal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adfel\b]i
+id="kab-ea-0025"
+hint="Addad amaruz (EA) : sseqdec « udfel » deg umkan n « adfel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adif\b]i
+id="kab-ea-0026"
+hint="Addad amaruz (EA) : sseqdec « wadif » deg umkan n « adif » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+idlisen\b]i
+id="kab-ea-0027"
+hint="Addad amaruz (EA) : sseqdec « yidlisen » deg umkan n « idlisen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adlis\b]i
+id="kab-ea-0028"
+hint="Addad amaruz (EA) : sseqdec « udlis » deg umkan n « adlis » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+idurar\b]i
+id="kab-ea-0029"
+hint="Addad amaruz (EA) : sseqdec « yidurar » deg umkan n « idurar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adrar\b]i
+id="kab-ea-0030"
+hint="Addad amaruz (EA) : sseqdec « udrar » deg umkan n « adrar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+adrim\b]i
+id="kab-ea-0031"
+hint="Addad amaruz (EA) : sseqdec « udrim » deg umkan n « adrim » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ifuyla\b]i
+id="kab-ea-0032"
+hint="Addad amaruz (EA) : sseqdec « yifuyla » deg umkan n « ifuyla » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afaylu\b]i
+id="kab-ea-0033"
+hint="Addad amaruz (EA) : sseqdec « ufaylu » deg umkan n « afaylu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afella\b]i
+id="kab-ea-0034"
+hint="Addad amaruz (EA) : sseqdec « ufella » deg umkan n « afella » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afelleq\b]i
+id="kab-ea-0035"
+hint="Addad amaruz (EA) : sseqdec « ufelleq » deg umkan n « afelleq » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afenǧal\b]i
+id="kab-ea-0036"
+hint="Addad amaruz (EA) : sseqdec « ufenǧal » deg umkan n « afenǧal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ifniqen\b]i
+id="kab-ea-0037"
+hint="Addad amaruz (EA) : sseqdec « yifniqen » deg umkan n « ifniqen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afniq\b]i
+id="kab-ea-0038"
+hint="Addad amaruz (EA) : sseqdec « ufniq » deg umkan n « afniq » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ifrax\b]i
+id="kab-ea-0039"
+hint="Addad amaruz (EA) : sseqdec « yifrax » deg umkan n « ifrax » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afrux\b]i
+id="kab-ea-0040"
+hint="Addad amaruz (EA) : sseqdec « ufrux » deg umkan n « afrux » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afud\b]i
+id="kab-ea-0041"
+hint="Addad amaruz (EA) : sseqdec « ufud » deg umkan n « afud » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ifassen\b]i
+id="kab-ea-0042"
+hint="Addad amaruz (EA) : sseqdec « yifassen » deg umkan n « ifassen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+afus\b]i
+id="kab-ea-0043"
+hint="Addad amaruz (EA) : sseqdec « ufus » deg umkan n « afus » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ageffur\b]i
+id="kab-ea-0044"
+hint="Addad amaruz (EA) : sseqdec « ugeffur » deg umkan n « ageffur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+agellid\b]i
+id="kab-ea-0045"
+hint="Addad amaruz (EA) : sseqdec « ugellid » deg umkan n « agellid » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+agerdas\b]i
+id="kab-ea-0046"
+hint="Addad amaruz (EA) : sseqdec « ugerdas » deg umkan n « agerdas » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aggur\b]i
+id="kab-ea-0047"
+hint="Addad amaruz (EA) : sseqdec « waggur » deg umkan n « aggur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+agmuḍ\b]i
+id="kab-ea-0048"
+hint="Addad amaruz (EA) : sseqdec « ugmuḍ » deg umkan n « agmuḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+igerdan\b]i
+id="kab-ea-0049"
+hint="Addad amaruz (EA) : sseqdec « yigerdan » deg umkan n « igerdan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+agrud\b]i
+id="kab-ea-0050"
+hint="Addad amaruz (EA) : sseqdec « ugrud » deg umkan n « agrud » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+agujil\b]i
+id="kab-ea-0051"
+hint="Addad amaruz (EA) : sseqdec « ugujil » deg umkan n « agujil » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+agḍiḍ\b]i
+id="kab-ea-0052"
+hint="Addad amaruz (EA) : sseqdec « ugḍiḍ » deg umkan n « agḍiḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ahil\b]i
+id="kab-ea-0053"
+hint="Addad amaruz (EA) : sseqdec « wahil » deg umkan n « ahil » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ajdid\b]i
+id="kab-ea-0054"
+hint="Addad amaruz (EA) : sseqdec « ujdid » deg umkan n « ajdid » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ikabaren\b]i
+id="kab-ea-0055"
+hint="Addad amaruz (EA) : sseqdec « yikabaren » deg umkan n « ikabaren » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akabar\b]i
+id="kab-ea-0056"
+hint="Addad amaruz (EA) : sseqdec « ukabar » deg umkan n « akabar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akamyun\b]i
+id="kab-ea-0057"
+hint="Addad amaruz (EA) : sseqdec « ukamyun » deg umkan n « akamyun » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akayad\b]i
+id="kab-ea-0058"
+hint="Addad amaruz (EA) : sseqdec « ukayad » deg umkan n « akayad » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akeddab\b]i
+id="kab-ea-0059"
+hint="Addad amaruz (EA) : sseqdec « ukeddab » deg umkan n « akeddab » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akersi\b]i
+id="kab-ea-0060"
+hint="Addad amaruz (EA) : sseqdec « ukersi » deg umkan n « akersi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akeryun\b]i
+id="kab-ea-0061"
+hint="Addad amaruz (EA) : sseqdec « ukeryun » deg umkan n « akeryun » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akeyyef\b]i
+id="kab-ea-0062"
+hint="Addad amaruz (EA) : sseqdec « ukeyyef » deg umkan n « akeyyef » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aklan\b]i
+id="kab-ea-0063"
+hint="Addad amaruz (EA) : sseqdec « waklan » deg umkan n « aklan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akli\b]i
+id="kab-ea-0064"
+hint="Addad amaruz (EA) : sseqdec « wakli » deg umkan n « akli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ikesman\b]i
+id="kab-ea-0065"
+hint="Addad amaruz (EA) : sseqdec « yikesman » deg umkan n « ikesman » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aksum\b]i
+id="kab-ea-0066"
+hint="Addad amaruz (EA) : sseqdec « uksum » deg umkan n « aksum » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akuden\b]i
+id="kab-ea-0067"
+hint="Addad amaruz (EA) : sseqdec « wakuden » deg umkan n « akuden » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akud\b]i
+id="kab-ea-0068"
+hint="Addad amaruz (EA) : sseqdec « wakud » deg umkan n « akud » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akukru\b]i
+id="kab-ea-0069"
+hint="Addad amaruz (EA) : sseqdec « ukukru » deg umkan n « akukru » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+allaɣ\b]i
+id="kab-ea-0070"
+hint="Addad amaruz (EA) : sseqdec « wallaɣ » deg umkan n « allaɣ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+almi\b]i
+id="kab-ea-0071"
+hint="Addad amaruz (EA) : sseqdec « ulmi » deg umkan n « almi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aluḍ\b]i
+id="kab-ea-0072"
+hint="Addad amaruz (EA) : sseqdec « waluḍ » deg umkan n « aluḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ileɣman\b]i
+id="kab-ea-0073"
+hint="Addad amaruz (EA) : sseqdec « yileɣman » deg umkan n « ileɣman » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+alɣem\b]i
+id="kab-ea-0074"
+hint="Addad amaruz (EA) : sseqdec « ulɣem » deg umkan n « alɣem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amagrad\b]i
+id="kab-ea-0075"
+hint="Addad amaruz (EA) : sseqdec « umagrad » deg umkan n « amagrad » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amahil\b]i
+id="kab-ea-0076"
+hint="Addad amaruz (EA) : sseqdec « umahil » deg umkan n « amahil » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amakar\b]i
+id="kab-ea-0077"
+hint="Addad amaruz (EA) : sseqdec « umakar » deg umkan n « amakar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aman\b]i
+id="kab-ea-0078"
+hint="Addad amaruz (EA) : sseqdec « waman » deg umkan n « aman » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amaru\b]i
+id="kab-ea-0079"
+hint="Addad amaruz (EA) : sseqdec « umaru » deg umkan n « amaru » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imawalen\b]i
+id="kab-ea-0080"
+hint="Addad amaruz (EA) : sseqdec « yimawalen » deg umkan n « imawalen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amawal\b]i
+id="kab-ea-0081"
+hint="Addad amaruz (EA) : sseqdec « umawal » deg umkan n « amawal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amaynut\b]i
+id="kab-ea-0082"
+hint="Addad amaruz (EA) : sseqdec « umaynut » deg umkan n « amaynut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amaḍal\b]i
+id="kab-ea-0083"
+hint="Addad amaruz (EA) : sseqdec « umaḍal » deg umkan n « amaḍal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imcac\b]i
+id="kab-ea-0084"
+hint="Addad amaruz (EA) : sseqdec « yimcac » deg umkan n « imcac » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amcic\b]i
+id="kab-ea-0085"
+hint="Addad amaruz (EA) : sseqdec « umcic » deg umkan n « amcic » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amdakkel\b]i
+id="kab-ea-0086"
+hint="Addad amaruz (EA) : sseqdec « umdakkel » deg umkan n « amdakkel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imdanen\b]i
+id="kab-ea-0087"
+hint="Addad amaruz (EA) : sseqdec « yimdanen » deg umkan n « imdanen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amdan\b]i
+id="kab-ea-0088"
+hint="Addad amaruz (EA) : sseqdec « umdan » deg umkan n « amdan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amecḥaḥ\b]i
+id="kab-ea-0089"
+hint="Addad amaruz (EA) : sseqdec « umecḥaḥ » deg umkan n « amecḥaḥ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imedyaten\b]i
+id="kab-ea-0090"
+hint="Addad amaruz (EA) : sseqdec « yimedyaten » deg umkan n « imedyaten » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amedya\b]i
+id="kab-ea-0091"
+hint="Addad amaruz (EA) : sseqdec « umedya » deg umkan n « amedya » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amedyaz\b]i
+id="kab-ea-0092"
+hint="Addad amaruz (EA) : sseqdec « umedyaz » deg umkan n « amedyaz » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ameggaz\b]i
+id="kab-ea-0093"
+hint="Addad amaruz (EA) : sseqdec « umeggaz » deg umkan n « ameggaz » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amellal\b]i
+id="kab-ea-0094"
+hint="Addad amaruz (EA) : sseqdec « umellal » deg umkan n « amellal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amennuɣ\b]i
+id="kab-ea-0095"
+hint="Addad amaruz (EA) : sseqdec « umennuɣ » deg umkan n « amennuɣ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amenzu\b]i
+id="kab-ea-0096"
+hint="Addad amaruz (EA) : sseqdec « umenzu » deg umkan n « amenzu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ameslay\b]i
+id="kab-ea-0097"
+hint="Addad amaruz (EA) : sseqdec « umeslay » deg umkan n « ameslay » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amezruy\b]i
+id="kab-ea-0098"
+hint="Addad amaruz (EA) : sseqdec « umezruy » deg umkan n « amezruy » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imegran\b]i
+id="kab-ea-0099"
+hint="Addad amaruz (EA) : sseqdec « yimegran » deg umkan n « imegran » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amger\b]i
+id="kab-ea-0100"
+hint="Addad amaruz (EA) : sseqdec « umger » deg umkan n « amger » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amgired\b]i
+id="kab-ea-0101"
+hint="Addad amaruz (EA) : sseqdec « umgired » deg umkan n « amgired » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imiḍanen\b]i
+id="kab-ea-0102"
+hint="Addad amaruz (EA) : sseqdec « yimiḍanen » deg umkan n « imiḍanen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amiḍan\b]i
+id="kab-ea-0103"
+hint="Addad amaruz (EA) : sseqdec « umiḍan » deg umkan n « amiḍan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amkan\b]i
+id="kab-ea-0104"
+hint="Addad amaruz (EA) : sseqdec « umkan » deg umkan n « amkan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imnayen\b]i
+id="kab-ea-0105"
+hint="Addad amaruz (EA) : sseqdec « yimnayen » deg umkan n « imnayen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amnay\b]i
+id="kab-ea-0106"
+hint="Addad amaruz (EA) : sseqdec « umnay » deg umkan n « amnay » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amrar\b]i
+id="kab-ea-0107"
+hint="Addad amaruz (EA) : sseqdec « umrar » deg umkan n « amrar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amtiweg\b]i
+id="kab-ea-0108"
+hint="Addad amaruz (EA) : sseqdec « umtiweg » deg umkan n « amtiweg » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amur\b]i
+id="kab-ea-0109"
+hint="Addad amaruz (EA) : sseqdec « umur » deg umkan n « amur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imyagen\b]i
+id="kab-ea-0110"
+hint="Addad amaruz (EA) : sseqdec « yimyagen » deg umkan n « imyagen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amyag\b]i
+id="kab-ea-0111"
+hint="Addad amaruz (EA) : sseqdec « umyag » deg umkan n « amyag » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amɣar\b]i
+id="kab-ea-0112"
+hint="Addad amaruz (EA) : sseqdec « umɣar » deg umkan n « amɣar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amḍan\b]i
+id="kab-ea-0113"
+hint="Addad amaruz (EA) : sseqdec « umḍan » deg umkan n « amḍan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+amḍiq\b]i
+id="kab-ea-0114"
+hint="Addad amaruz (EA) : sseqdec « umḍiq » deg umkan n « amḍiq » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+inadiyen\b]i
+id="kab-ea-0115"
+hint="Addad amaruz (EA) : sseqdec « yinadiyen » deg umkan n « inadiyen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anadi\b]i
+id="kab-ea-0116"
+hint="Addad amaruz (EA) : sseqdec « unadi » deg umkan n « anadi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anafag\b]i
+id="kab-ea-0117"
+hint="Addad amaruz (EA) : sseqdec « unafag » deg umkan n « anafag » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anagraw\b]i
+id="kab-ea-0118"
+hint="Addad amaruz (EA) : sseqdec « unagraw » deg umkan n « anagraw » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anamek\b]i
+id="kab-ea-0119"
+hint="Addad amaruz (EA) : sseqdec « unamek » deg umkan n « anamek » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anarag\b]i
+id="kab-ea-0120"
+hint="Addad amaruz (EA) : sseqdec « unarag » deg umkan n « anarag » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anaẓur\b]i
+id="kab-ea-0121"
+hint="Addad amaruz (EA) : sseqdec « unaẓur » deg umkan n « anaẓur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anebdu\b]i
+id="kab-ea-0122"
+hint="Addad amaruz (EA) : sseqdec « unebdu » deg umkan n « anebdu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ineggura\b]i
+id="kab-ea-0123"
+hint="Addad amaruz (EA) : sseqdec « yineggura » deg umkan n « ineggura » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aneggaru\b]i
+id="kab-ea-0124"
+hint="Addad amaruz (EA) : sseqdec « uneggaru » deg umkan n « aneggaru » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anelmad\b]i
+id="kab-ea-0125"
+hint="Addad amaruz (EA) : sseqdec « unelmad » deg umkan n « anelmad » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anesnas\b]i
+id="kab-ea-0126"
+hint="Addad amaruz (EA) : sseqdec « unesnas » deg umkan n « anesnas » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+anezgum\b]i
+id="kab-ea-0127"
+hint="Addad amaruz (EA) : sseqdec « unezgum » deg umkan n « anezgum » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ineɣmasen\b]i
+id="kab-ea-0128"
+hint="Addad amaruz (EA) : sseqdec « yineɣmasen » deg umkan n « ineɣmasen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aneɣmas\b]i
+id="kab-ea-0129"
+hint="Addad amaruz (EA) : sseqdec « uneɣmas » deg umkan n « aneɣmas » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+annar\b]i
+id="kab-ea-0130"
+hint="Addad amaruz (EA) : sseqdec « unnar » deg umkan n « annar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+apulis\b]i
+id="kab-ea-0131"
+hint="Addad amaruz (EA) : sseqdec « upulis » deg umkan n « apulis » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqbayli\b]i
+id="kab-ea-0132"
+hint="Addad amaruz (EA) : sseqdec « uqbayli » deg umkan n « aqbayli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taqcict\b]i
+id="kab-ea-0133"
+hint="Addad amaruz (EA) : sseqdec « teqcict » deg umkan n « taqcict » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqcic\b]i
+id="kab-ea-0134"
+hint="Addad amaruz (EA) : sseqdec « uqcic » deg umkan n « aqcic » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqdim\b]i
+id="kab-ea-0135"
+hint="Addad amaruz (EA) : sseqdec « uqdim » deg umkan n « aqdim » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqeddac\b]i
+id="kab-ea-0136"
+hint="Addad amaruz (EA) : sseqdec « uqeddac » deg umkan n « aqeddac » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqerru\b]i
+id="kab-ea-0137"
+hint="Addad amaruz (EA) : sseqdec « uqerru » deg umkan n « aqerru » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqerruy\b]i
+id="kab-ea-0138"
+hint="Addad amaruz (EA) : sseqdec « uqerruy » deg umkan n « aqerruy » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqeṛṛu\b]i
+id="kab-ea-0139"
+hint="Addad amaruz (EA) : sseqdec « uqeṛṛu » deg umkan n « aqeṛṛu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iqjan\b]i
+id="kab-ea-0140"
+hint="Addad amaruz (EA) : sseqdec « yiqjan » deg umkan n « iqjan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqjun\b]i
+id="kab-ea-0141"
+hint="Addad amaruz (EA) : sseqdec « uqjun » deg umkan n « aqjun » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqrab\b]i
+id="kab-ea-0142"
+hint="Addad amaruz (EA) : sseqdec « uqrab » deg umkan n « aqrab » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aqrur\b]i
+id="kab-ea-0143"
+hint="Addad amaruz (EA) : sseqdec « uqrur » deg umkan n « aqrur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+irgazen\b]i
+id="kab-ea-0144"
+hint="Addad amaruz (EA) : sseqdec « yirgazen » deg umkan n « irgazen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+argaz\b]i
+id="kab-ea-0145"
+hint="Addad amaruz (EA) : sseqdec « wergaz » deg umkan n « argaz » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+arrac\b]i
+id="kab-ea-0146"
+hint="Addad amaruz (EA) : sseqdec « warrac » deg umkan n « arrac » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+arraw\b]i
+id="kab-ea-0147"
+hint="Addad amaruz (EA) : sseqdec « warraw » deg umkan n « arraw » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+arraz\b]i
+id="kab-ea-0148"
+hint="Addad amaruz (EA) : sseqdec « urraz » deg umkan n « arraz » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asaru\b]i
+id="kab-ea-0149"
+hint="Addad amaruz (EA) : sseqdec « usaru » deg umkan n « asaru » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asawen\b]i
+id="kab-ea-0150"
+hint="Addad amaruz (EA) : sseqdec « usawen » deg umkan n « asawen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asaḍuf\b]i
+id="kab-ea-0151"
+hint="Addad amaruz (EA) : sseqdec « usaḍuf » deg umkan n « asaḍuf » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asdegdeg\b]i
+id="kab-ea-0152"
+hint="Addad amaruz (EA) : sseqdec « usdegdeg » deg umkan n « asdegdeg » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asefk\b]i
+id="kab-ea-0153"
+hint="Addad amaruz (EA) : sseqdec « usefk » deg umkan n « asefk » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+isefra\b]i
+id="kab-ea-0154"
+hint="Addad amaruz (EA) : sseqdec « yisefra » deg umkan n « isefra » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asefru\b]i
+id="kab-ea-0155"
+hint="Addad amaruz (EA) : sseqdec « usefru » deg umkan n « asefru » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iseggasen\b]i
+id="kab-ea-0156"
+hint="Addad amaruz (EA) : sseqdec « yiseggasen » deg umkan n « iseggasen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aseggas\b]i
+id="kab-ea-0157"
+hint="Addad amaruz (EA) : sseqdec « useggas » deg umkan n « aseggas » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asegzawal\b]i
+id="kab-ea-0158"
+hint="Addad amaruz (EA) : sseqdec « usegzawal » deg umkan n « asegzawal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+isekkilen\b]i
+id="kab-ea-0159"
+hint="Addad amaruz (EA) : sseqdec « yisekkilen » deg umkan n « isekkilen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asekkil\b]i
+id="kab-ea-0160"
+hint="Addad amaruz (EA) : sseqdec « usekkil » deg umkan n « asekkil » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aseklu\b]i
+id="kab-ea-0161"
+hint="Addad amaruz (EA) : sseqdec « useklu » deg umkan n « aseklu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iselkimen\b]i
+id="kab-ea-0162"
+hint="Addad amaruz (EA) : sseqdec « yiselkimen » deg umkan n « iselkimen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aselkim\b]i
+id="kab-ea-0163"
+hint="Addad amaruz (EA) : sseqdec « uselkim » deg umkan n « aselkim » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aselmad\b]i
+id="kab-ea-0164"
+hint="Addad amaruz (EA) : sseqdec « uselmad » deg umkan n « aselmad » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aselway\b]i
+id="kab-ea-0165"
+hint="Addad amaruz (EA) : sseqdec « uselway » deg umkan n « aselway » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asemmiḍ\b]i
+id="kab-ea-0166"
+hint="Addad amaruz (EA) : sseqdec « usemmiḍ » deg umkan n « asemmiḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asensu\b]i
+id="kab-ea-0167"
+hint="Addad amaruz (EA) : sseqdec « usensu » deg umkan n « asensu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asentel\b]i
+id="kab-ea-0168"
+hint="Addad amaruz (EA) : sseqdec « usentel » deg umkan n « asentel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aseqdec\b]i
+id="kab-ea-0169"
+hint="Addad amaruz (EA) : sseqdec « useqdec » deg umkan n « aseqdec » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aseqqi\b]i
+id="kab-ea-0170"
+hint="Addad amaruz (EA) : sseqdec « useqqi » deg umkan n « aseqqi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aserwal\b]i
+id="kab-ea-0171"
+hint="Addad amaruz (EA) : sseqdec « userwal » deg umkan n « aserwal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asfaylu\b]i
+id="kab-ea-0172"
+hint="Addad amaruz (EA) : sseqdec « usfaylu » deg umkan n « asfaylu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asgunfu\b]i
+id="kab-ea-0173"
+hint="Addad amaruz (EA) : sseqdec « usgunfu » deg umkan n « asgunfu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+isaffen\b]i
+id="kab-ea-0174"
+hint="Addad amaruz (EA) : sseqdec « yisaffen » deg umkan n « isaffen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asif\b]i
+id="kab-ea-0175"
+hint="Addad amaruz (EA) : sseqdec « wasif » deg umkan n « asif » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asigna\b]i
+id="kab-ea-0176"
+hint="Addad amaruz (EA) : sseqdec « usigna » deg umkan n « asigna » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asikel\b]i
+id="kab-ea-0177"
+hint="Addad amaruz (EA) : sseqdec « usikel » deg umkan n « asikel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asirem\b]i
+id="kab-ea-0178"
+hint="Addad amaruz (EA) : sseqdec « usirem » deg umkan n « asirem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asiwel\b]i
+id="kab-ea-0179"
+hint="Addad amaruz (EA) : sseqdec « usiwel » deg umkan n « asiwel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+askar\b]i
+id="kab-ea-0180"
+hint="Addad amaruz (EA) : sseqdec « uskar » deg umkan n « askar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aslem\b]i
+id="kab-ea-0181"
+hint="Addad amaruz (EA) : sseqdec « uslem » deg umkan n « aslem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ussan\b]i
+id="kab-ea-0182"
+hint="Addad amaruz (EA) : sseqdec « wussan » deg umkan n « ussan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ass\b]i
+id="kab-ea-0183"
+hint="Addad amaruz (EA) : sseqdec « wass » deg umkan n « ass » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+assaɣ\b]i
+id="kab-ea-0184"
+hint="Addad amaruz (EA) : sseqdec « wassaɣ » deg umkan n « assaɣ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asteqsi\b]i
+id="kab-ea-0185"
+hint="Addad amaruz (EA) : sseqdec « usteqsi » deg umkan n « asteqsi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asuter\b]i
+id="kab-ea-0186"
+hint="Addad amaruz (EA) : sseqdec « usuter » deg umkan n « asuter » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+asḥissef\b]i
+id="kab-ea-0187"
+hint="Addad amaruz (EA) : sseqdec « usḥissef » deg umkan n « asḥissef » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+atmaten\b]i
+id="kab-ea-0188"
+hint="Addad amaruz (EA) : sseqdec « watmaten » deg umkan n « atmaten » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+itmunen\b]i
+id="kab-ea-0189"
+hint="Addad amaruz (EA) : sseqdec « yitmunen » deg umkan n « itmunen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+atmun\b]i
+id="kab-ea-0190"
+hint="Addad amaruz (EA) : sseqdec « utmun » deg umkan n « atmun » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awalen\b]i
+id="kab-ea-0191"
+hint="Addad amaruz (EA) : sseqdec « wawalen » deg umkan n « awalen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awal\b]i
+id="kab-ea-0192"
+hint="Addad amaruz (EA) : sseqdec « wawal » deg umkan n « awal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iwunak\b]i
+id="kab-ea-0193"
+hint="Addad amaruz (EA) : sseqdec « yiwunak » deg umkan n « iwunak » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awanek\b]i
+id="kab-ea-0194"
+hint="Addad amaruz (EA) : sseqdec « uwanek » deg umkan n « awanek » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awezzeɛ\b]i
+id="kab-ea-0195"
+hint="Addad amaruz (EA) : sseqdec « uwezzeɛ » deg umkan n « awezzeɛ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awezɣi\b]i
+id="kab-ea-0196"
+hint="Addad amaruz (EA) : sseqdec « uwezɣi » deg umkan n « awezɣi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aweɛṛan\b]i
+id="kab-ea-0197"
+hint="Addad amaruz (EA) : sseqdec « uweɛṛan » deg umkan n « aweɛṛan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awtul\b]i
+id="kab-ea-0198"
+hint="Addad amaruz (EA) : sseqdec « uwtul » deg umkan n « awtul » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+awḥid\b]i
+id="kab-ea-0199"
+hint="Addad amaruz (EA) : sseqdec « uwḥid » deg umkan n « awḥid » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+axeddim\b]i
+id="kab-ea-0200"
+hint="Addad amaruz (EA) : sseqdec « uxeddim » deg umkan n « axeddim » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+axemmem\b]i
+id="kab-ea-0201"
+hint="Addad amaruz (EA) : sseqdec « uxemmem » deg umkan n « axemmem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ixxamen\b]i
+id="kab-ea-0202"
+hint="Addad amaruz (EA) : sseqdec « yixxamen » deg umkan n « ixxamen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+axxam\b]i
+id="kab-ea-0203"
+hint="Addad amaruz (EA) : sseqdec « uxxam » deg umkan n « axxam » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iyuzaḍ\b]i
+id="kab-ea-0204"
+hint="Addad amaruz (EA) : sseqdec « yiyuzaḍ » deg umkan n « iyuzaḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ayaziḍ\b]i
+id="kab-ea-0205"
+hint="Addad amaruz (EA) : sseqdec « uyaziḍ » deg umkan n « ayaziḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aydeg\b]i
+id="kab-ea-0206"
+hint="Addad amaruz (EA) : sseqdec « uydeg » deg umkan n « aydeg » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iḍan\b]i
+id="kab-ea-0207"
+hint="Addad amaruz (EA) : sseqdec « yiḍan » deg umkan n « iḍan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aydi\b]i
+id="kab-ea-0208"
+hint="Addad amaruz (EA) : sseqdec « waydi » deg umkan n « aydi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ayefki\b]i
+id="kab-ea-0209"
+hint="Addad amaruz (EA) : sseqdec « uyefki » deg umkan n « ayefki » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ayla\b]i
+id="kab-ea-0210"
+hint="Addad amaruz (EA) : sseqdec « wayla » deg umkan n « ayla » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ayyuren\b]i
+id="kab-ea-0211"
+hint="Addad amaruz (EA) : sseqdec « wayyuren » deg umkan n « ayyuren » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ayyur\b]i
+id="kab-ea-0212"
+hint="Addad amaruz (EA) : sseqdec « wayyur » deg umkan n « ayyur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azagur\b]i
+id="kab-ea-0213"
+hint="Addad amaruz (EA) : sseqdec « uzagur » deg umkan n « azagur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azal\b]i
+id="kab-ea-0214"
+hint="Addad amaruz (EA) : sseqdec « wazal » deg umkan n « azal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azemz\b]i
+id="kab-ea-0215"
+hint="Addad amaruz (EA) : sseqdec « uzemz » deg umkan n « azemz » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azgen\b]i
+id="kab-ea-0216"
+hint="Addad amaruz (EA) : sseqdec « uzgen » deg umkan n « azgen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azref\b]i
+id="kab-ea-0217"
+hint="Addad amaruz (EA) : sseqdec « uzref » deg umkan n « azref » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azrem\b]i
+id="kab-ea-0218"
+hint="Addad amaruz (EA) : sseqdec « uzrem » deg umkan n « azrem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azul\b]i
+id="kab-ea-0219"
+hint="Addad amaruz (EA) : sseqdec « uzul » deg umkan n « azul » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azuran\b]i
+id="kab-ea-0220"
+hint="Addad amaruz (EA) : sseqdec « uzuran » deg umkan n « azuran » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azzayri\b]i
+id="kab-ea-0221"
+hint="Addad amaruz (EA) : sseqdec « uzzayri » deg umkan n « azzayri » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+azɣal\b]i
+id="kab-ea-0222"
+hint="Addad amaruz (EA) : sseqdec « uzɣal » deg umkan n « azɣal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aɛdaw\b]i
+id="kab-ea-0223"
+hint="Addad amaruz (EA) : sseqdec « uɛdaw » deg umkan n « aɛdaw » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aɛebbuḍ\b]i
+id="kab-ea-0224"
+hint="Addad amaruz (EA) : sseqdec « uɛebbuḍ » deg umkan n « aɛebbuḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aɣerbaz\b]i
+id="kab-ea-0225"
+hint="Addad amaruz (EA) : sseqdec « uɣerbaz » deg umkan n « aɣerbaz » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aɣilif\b]i
+id="kab-ea-0226"
+hint="Addad amaruz (EA) : sseqdec « uɣilif » deg umkan n « aɣilif » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iɣyal\b]i
+id="kab-ea-0227"
+hint="Addad amaruz (EA) : sseqdec « yiɣyal » deg umkan n « iɣyal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḍad\b]i
+id="kab-ea-0228"
+hint="Addad amaruz (EA) : sseqdec « uḍad » deg umkan n « aḍad » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḍar\b]i
+id="kab-ea-0229"
+hint="Addad amaruz (EA) : sseqdec « uḍar » deg umkan n « aḍar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḍaṛ\b]i
+id="kab-ea-0230"
+hint="Addad amaruz (EA) : sseqdec « uḍaṛ » deg umkan n « aḍaṛ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḍris\b]i
+id="kab-ea-0231"
+hint="Addad amaruz (EA) : sseqdec « uḍris » deg umkan n « aḍris » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḍu\b]i
+id="kab-ea-0232"
+hint="Addad amaruz (EA) : sseqdec « waḍu » deg umkan n « aḍu » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḥbib\b]i
+id="kab-ea-0233"
+hint="Addad amaruz (EA) : sseqdec « uḥbib » deg umkan n « aḥbib » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḥerbal\b]i
+id="kab-ea-0234"
+hint="Addad amaruz (EA) : sseqdec « uḥerbal » deg umkan n « aḥerbal » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aḥric\b]i
+id="kab-ea-0235"
+hint="Addad amaruz (EA) : sseqdec « uḥric » deg umkan n « aḥric » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aṭṭan\b]i
+id="kab-ea-0236"
+hint="Addad amaruz (EA) : sseqdec « waṭṭan » deg umkan n « aṭṭan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aẓawali\b]i
+id="kab-ea-0237"
+hint="Addad amaruz (EA) : sseqdec « uẓawali » deg umkan n « aẓawali » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aẓawan\b]i
+id="kab-ea-0238"
+hint="Addad amaruz (EA) : sseqdec « uẓawan » deg umkan n « aẓawan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aẓayer\b]i
+id="kab-ea-0239"
+hint="Addad amaruz (EA) : sseqdec « uẓayer » deg umkan n « aẓayer » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+aẓidan\b]i
+id="kab-ea-0240"
+hint="Addad amaruz (EA) : sseqdec « uẓidan » deg umkan n « aẓidan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ibawen\b]i
+id="kab-ea-0241"
+hint="Addad amaruz (EA) : sseqdec « yibawen » deg umkan n « ibawen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ibiw\b]i
+id="kab-ea-0242"
+hint="Addad amaruz (EA) : sseqdec « yibiw » deg umkan n « ibiw » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+idammen\b]i
+id="kab-ea-0243"
+hint="Addad amaruz (EA) : sseqdec « yidammen » deg umkan n « idammen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+idis\b]i
+id="kab-ea-0244"
+hint="Addad amaruz (EA) : sseqdec « yidis » deg umkan n « idis » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+idles\b]i
+id="kab-ea-0245"
+hint="Addad amaruz (EA) : sseqdec « yidles » deg umkan n « idles » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+idrimen\b]i
+id="kab-ea-0246"
+hint="Addad amaruz (EA) : sseqdec « yidrimen » deg umkan n « idrimen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ifadden\b]i
+id="kab-ea-0247"
+hint="Addad amaruz (EA) : sseqdec « yifadden » deg umkan n « ifadden » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ifker\b]i
+id="kab-ea-0248"
+hint="Addad amaruz (EA) : sseqdec « yifker » deg umkan n « ifker » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+igenwan\b]i
+id="kab-ea-0249"
+hint="Addad amaruz (EA) : sseqdec « yigenwan » deg umkan n « igenwan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+igenni\b]i
+id="kab-ea-0250"
+hint="Addad amaruz (EA) : sseqdec « yigenni » deg umkan n « igenni » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iken\b]i
+id="kab-ea-0251"
+hint="Addad amaruz (EA) : sseqdec « yiken » deg umkan n « iken » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+akraren\b]i
+id="kab-ea-0252"
+hint="Addad amaruz (EA) : sseqdec « wakraren » deg umkan n « akraren » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ikerri\b]i
+id="kab-ea-0253"
+hint="Addad amaruz (EA) : sseqdec « yikerri » deg umkan n « ikerri » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ilelli\b]i
+id="kab-ea-0254"
+hint="Addad amaruz (EA) : sseqdec « yilelli » deg umkan n « ilelli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ilem\b]i
+id="kab-ea-0255"
+hint="Addad amaruz (EA) : sseqdec « yilem » deg umkan n « ilem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ilemẓi\b]i
+id="kab-ea-0256"
+hint="Addad amaruz (EA) : sseqdec « yilemẓi » deg umkan n « ilemẓi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imalas\b]i
+id="kab-ea-0257"
+hint="Addad amaruz (EA) : sseqdec « yimalas » deg umkan n « imalas » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iman\b]i
+id="kab-ea-0258"
+hint="Addad amaruz (EA) : sseqdec « yiman » deg umkan n « iman » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imawlan\b]i
+id="kab-ea-0259"
+hint="Addad amaruz (EA) : sseqdec « yimawlan » deg umkan n « imawlan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imekli\b]i
+id="kab-ea-0260"
+hint="Addad amaruz (EA) : sseqdec « yimekli » deg umkan n « imekli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imensi\b]i
+id="kab-ea-0261"
+hint="Addad amaruz (EA) : sseqdec « yemensi » deg umkan n « imensi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imeṭṭi\b]i
+id="kab-ea-0262"
+hint="Addad amaruz (EA) : sseqdec « yimeṭṭi » deg umkan n « imeṭṭi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+imɣan\b]i
+id="kab-ea-0263"
+hint="Addad amaruz (EA) : sseqdec « yimɣan » deg umkan n « imɣan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+inaw\b]i
+id="kab-ea-0264"
+hint="Addad amaruz (EA) : sseqdec « yinaw » deg umkan n « inaw » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+inebgi\b]i
+id="kab-ea-0265"
+hint="Addad amaruz (EA) : sseqdec « yinebgi » deg umkan n « inebgi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ineslem\b]i
+id="kab-ea-0266"
+hint="Addad amaruz (EA) : sseqdec « yineslem » deg umkan n « ineslem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iqbac\b]i
+id="kab-ea-0267"
+hint="Addad amaruz (EA) : sseqdec « yiqbac » deg umkan n « iqbac » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iqqiḥ\b]i
+id="kab-ea-0268"
+hint="Addad amaruz (EA) : sseqdec « yiqqiḥ » deg umkan n « iqqiḥ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+isalli\b]i
+id="kab-ea-0269"
+hint="Addad amaruz (EA) : sseqdec « yisalli » deg umkan n « isalli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ismawen\b]i
+id="kab-ea-0270"
+hint="Addad amaruz (EA) : sseqdec « yismawen » deg umkan n « ismawen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+isem\b]i
+id="kab-ea-0271"
+hint="Addad amaruz (EA) : sseqdec « yisem » deg umkan n « isem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+isemmaḍen\b]i
+id="kab-ea-0272"
+hint="Addad amaruz (EA) : sseqdec « yisemmaḍen » deg umkan n « isemmaḍen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+itri\b]i
+id="kab-ea-0273"
+hint="Addad amaruz (EA) : sseqdec « yitri » deg umkan n « itri » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ixef\b]i
+id="kab-ea-0274"
+hint="Addad amaruz (EA) : sseqdec « yixef » deg umkan n « ixef » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+izem\b]i
+id="kab-ea-0275"
+hint="Addad amaruz (EA) : sseqdec « yizem » deg umkan n « izem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+izan\b]i
+id="kab-ea-0276"
+hint="Addad amaruz (EA) : sseqdec « yizan » deg umkan n « izan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+izi\b]i
+id="kab-ea-0277"
+hint="Addad amaruz (EA) : sseqdec « yizi » deg umkan n « izi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iɣisem\b]i
+id="kab-ea-0278"
+hint="Addad amaruz (EA) : sseqdec « yiɣisem » deg umkan n « iɣisem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iḍ\b]i
+id="kab-ea-0279"
+hint="Addad amaruz (EA) : sseqdec « yiḍ » deg umkan n « iḍ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iḍes\b]i
+id="kab-ea-0280"
+hint="Addad amaruz (EA) : sseqdec « yiḍes » deg umkan n « iḍes » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iṭijen\b]i
+id="kab-ea-0281"
+hint="Addad amaruz (EA) : sseqdec « yiṭijen » deg umkan n « iṭijen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+iṭij\b]i
+id="kab-ea-0282"
+hint="Addad amaruz (EA) : sseqdec « yiṭij » deg umkan n « iṭij » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taberkant\b]i
+id="kab-ea-0283"
+hint="Addad amaruz (EA) : sseqdec « tberkant » deg umkan n « taberkant » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tabewwaḍt\b]i
+id="kab-ea-0284"
+hint="Addad amaruz (EA) : sseqdec « tbewwaḍt » deg umkan n « tabewwaḍt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tibratin\b]i
+id="kab-ea-0285"
+hint="Addad amaruz (EA) : sseqdec « tebratin » deg umkan n « tibratin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tabrat\b]i
+id="kab-ea-0286"
+hint="Addad amaruz (EA) : sseqdec « tebrat » deg umkan n « tabrat » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tabyirt\b]i
+id="kab-ea-0287"
+hint="Addad amaruz (EA) : sseqdec « tebyirt » deg umkan n « tabyirt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tabṛat\b]i
+id="kab-ea-0288"
+hint="Addad amaruz (EA) : sseqdec « tebṛat » deg umkan n « tabṛat » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tacacit\b]i
+id="kab-ea-0289"
+hint="Addad amaruz (EA) : sseqdec « tcacit » deg umkan n « tacacit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tadamsa\b]i
+id="kab-ea-0290"
+hint="Addad amaruz (EA) : sseqdec « tdamsa » deg umkan n « tadamsa » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tadukli\b]i
+id="kab-ea-0291"
+hint="Addad amaruz (EA) : sseqdec « tdukli » deg umkan n « tadukli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tadyant\b]i
+id="kab-ea-0292"
+hint="Addad amaruz (EA) : sseqdec « tedyant » deg umkan n « tadyant » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tafrut\b]i
+id="kab-ea-0293"
+hint="Addad amaruz (EA) : sseqdec « tefrut » deg umkan n « tafrut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tafsut\b]i
+id="kab-ea-0294"
+hint="Addad amaruz (EA) : sseqdec « tefsut » deg umkan n « tafsut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tafukt\b]i
+id="kab-ea-0295"
+hint="Addad amaruz (EA) : sseqdec « tfukt » deg umkan n « tafukt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tafunast\b]i
+id="kab-ea-0296"
+hint="Addad amaruz (EA) : sseqdec « tfunast » deg umkan n « tafunast » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tafḍist\b]i
+id="kab-ea-0297"
+hint="Addad amaruz (EA) : sseqdec « tefḍist » deg umkan n « tafḍist » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tafṛansist\b]i
+id="kab-ea-0298"
+hint="Addad amaruz (EA) : sseqdec « tfṛansist » deg umkan n « tafṛansist » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tigersa\b]i
+id="kab-ea-0299"
+hint="Addad amaruz (EA) : sseqdec « tgersa » deg umkan n « tigersa » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tagrest\b]i
+id="kab-ea-0300"
+hint="Addad amaruz (EA) : sseqdec « tegrest » deg umkan n « tagrest » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takarḍa\b]i
+id="kab-ea-0301"
+hint="Addad amaruz (EA) : sseqdec « tkarḍa » deg umkan n « takarḍa » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tikebbaniyin\b]i
+id="kab-ea-0302"
+hint="Addad amaruz (EA) : sseqdec « tkebbaniyin » deg umkan n « tikebbaniyin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takebbanit\b]i
+id="kab-ea-0303"
+hint="Addad amaruz (EA) : sseqdec « tkebbanit » deg umkan n « takebbanit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takebbuḍt\b]i
+id="kab-ea-0304"
+hint="Addad amaruz (EA) : sseqdec « tkebbuḍt » deg umkan n « takebbuḍt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takerrust\b]i
+id="kab-ea-0305"
+hint="Addad amaruz (EA) : sseqdec « tkerrust » deg umkan n « takerrust » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takeṛṛust\b]i
+id="kab-ea-0306"
+hint="Addad amaruz (EA) : sseqdec « tkeṛṛust » deg umkan n « takeṛṛust » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiktabin\b]i
+id="kab-ea-0307"
+hint="Addad amaruz (EA) : sseqdec « tektabin » deg umkan n « tiktabin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taktabt\b]i
+id="kab-ea-0308"
+hint="Addad amaruz (EA) : sseqdec « tektabt » deg umkan n « taktabt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takti\b]i
+id="kab-ea-0309"
+hint="Addad amaruz (EA) : sseqdec « tekti » deg umkan n « takti » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+takurt\b]i
+id="kab-ea-0310"
+hint="Addad amaruz (EA) : sseqdec « tkurt » deg umkan n « takurt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tilila\b]i
+id="kab-ea-0311"
+hint="Addad amaruz (EA) : sseqdec « tlila » deg umkan n « tilila » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+talalit\b]i
+id="kab-ea-0312"
+hint="Addad amaruz (EA) : sseqdec « tlalit » deg umkan n « talalit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+talemmast\b]i
+id="kab-ea-0313"
+hint="Addad amaruz (EA) : sseqdec « tlemmast » deg umkan n « talemmast » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamacahut\b]i
+id="kab-ea-0314"
+hint="Addad amaruz (EA) : sseqdec « tmacahut » deg umkan n « tamacahut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timacinin\b]i
+id="kab-ea-0315"
+hint="Addad amaruz (EA) : sseqdec « tmacinin » deg umkan n « timacinin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamacint\b]i
+id="kab-ea-0316"
+hint="Addad amaruz (EA) : sseqdec « tmacint » deg umkan n « tamacint » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamara\b]i
+id="kab-ea-0317"
+hint="Addad amaruz (EA) : sseqdec « tmara » deg umkan n « tamara » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timizar\b]i
+id="kab-ea-0318"
+hint="Addad amaruz (EA) : sseqdec « tmizar » deg umkan n « timizar » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamazirt\b]i
+id="kab-ea-0319"
+hint="Addad amaruz (EA) : sseqdec « tmazirt » deg umkan n « tamazirt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamaziɣt\b]i
+id="kab-ea-0320"
+hint="Addad amaruz (EA) : sseqdec « tmaziɣt » deg umkan n « tamaziɣt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timcac\b]i
+id="kab-ea-0321"
+hint="Addad amaruz (EA) : sseqdec « temcac » deg umkan n « timcac » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamcict\b]i
+id="kab-ea-0322"
+hint="Addad amaruz (EA) : sseqdec « temcict » deg umkan n « tamcict » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timdinin\b]i
+id="kab-ea-0323"
+hint="Addad amaruz (EA) : sseqdec « temdinin » deg umkan n « timdinin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamdint\b]i
+id="kab-ea-0324"
+hint="Addad amaruz (EA) : sseqdec « temdint » deg umkan n « tamdint » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamecṭuḥt\b]i
+id="kab-ea-0325"
+hint="Addad amaruz (EA) : sseqdec « tmecṭuḥt » deg umkan n « tamecṭuḥt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tameddit\b]i
+id="kab-ea-0326"
+hint="Addad amaruz (EA) : sseqdec « tmeddit » deg umkan n « tameddit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tameddurt\b]i
+id="kab-ea-0327"
+hint="Addad amaruz (EA) : sseqdec « tmeddurt » deg umkan n « tameddurt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timellalin\b]i
+id="kab-ea-0328"
+hint="Addad amaruz (EA) : sseqdec « tmellalin » deg umkan n « timellalin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamellalt\b]i
+id="kab-ea-0329"
+hint="Addad amaruz (EA) : sseqdec « tmellalt » deg umkan n « tamellalt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tameqqrant\b]i
+id="kab-ea-0330"
+hint="Addad amaruz (EA) : sseqdec « tmeqqrant » deg umkan n « tameqqrant » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tameslayt\b]i
+id="kab-ea-0331"
+hint="Addad amaruz (EA) : sseqdec « tmeslayt » deg umkan n « tameslayt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tameɣra\b]i
+id="kab-ea-0332"
+hint="Addad amaruz (EA) : sseqdec « tmeɣra » deg umkan n « tameɣra » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timeṭṭutan\b]i
+id="kab-ea-0333"
+hint="Addad amaruz (EA) : sseqdec « tmeṭṭutan » deg umkan n « timeṭṭutan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tameṭṭut\b]i
+id="kab-ea-0334"
+hint="Addad amaruz (EA) : sseqdec « tmeṭṭut » deg umkan n « tameṭṭut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamsalt\b]i
+id="kab-ea-0335"
+hint="Addad amaruz (EA) : sseqdec « temsalt » deg umkan n « tamsalt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamsirt\b]i
+id="kab-ea-0336"
+hint="Addad amaruz (EA) : sseqdec « temsirt » deg umkan n « tamsirt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamsulta\b]i
+id="kab-ea-0337"
+hint="Addad amaruz (EA) : sseqdec « temsulta » deg umkan n « tamsulta » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timura\b]i
+id="kab-ea-0338"
+hint="Addad amaruz (EA) : sseqdec « tmura » deg umkan n « timura » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamurt\b]i
+id="kab-ea-0339"
+hint="Addad amaruz (EA) : sseqdec « tmurt » deg umkan n « tamurt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tamuɣli\b]i
+id="kab-ea-0340"
+hint="Addad amaruz (EA) : sseqdec « tmuɣli » deg umkan n « tamuɣli » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tanaɛurt\b]i
+id="kab-ea-0341"
+hint="Addad amaruz (EA) : sseqdec « tnaɛurt » deg umkan n « tanaɛurt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tanemmirt\b]i
+id="kab-ea-0342"
+hint="Addad amaruz (EA) : sseqdec « tnemmirt » deg umkan n « tanemmirt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tanezzayt\b]i
+id="kab-ea-0343"
+hint="Addad amaruz (EA) : sseqdec « tnezzayt » deg umkan n « tanezzayt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tannumi\b]i
+id="kab-ea-0344"
+hint="Addad amaruz (EA) : sseqdec « tennumi » deg umkan n « tannumi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiqbayliyin\b]i
+id="kab-ea-0345"
+hint="Addad amaruz (EA) : sseqdec « teqbayliyin » deg umkan n « tiqbayliyin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taqbaylit\b]i
+id="kab-ea-0346"
+hint="Addad amaruz (EA) : sseqdec « teqbaylit » deg umkan n « taqbaylit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tirukwin\b]i
+id="kab-ea-0347"
+hint="Addad amaruz (EA) : sseqdec « trukwin » deg umkan n « tirukwin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taruka\b]i
+id="kab-ea-0348"
+hint="Addad amaruz (EA) : sseqdec « truka » deg umkan n « taruka » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tisura\b]i
+id="kab-ea-0349"
+hint="Addad amaruz (EA) : sseqdec « tsura » deg umkan n « tisura » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tasarut\b]i
+id="kab-ea-0350"
+hint="Addad amaruz (EA) : sseqdec « tsarut » deg umkan n « tasarut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiseftiyin\b]i
+id="kab-ea-0351"
+hint="Addad amaruz (EA) : sseqdec « tseftiyin » deg umkan n « tiseftiyin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taseftit\b]i
+id="kab-ea-0352"
+hint="Addad amaruz (EA) : sseqdec « tseftit » deg umkan n « taseftit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tasemmaḍt\b]i
+id="kab-ea-0353"
+hint="Addad amaruz (EA) : sseqdec « tsemmaḍt » deg umkan n « tasemmaḍt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tasiwant\b]i
+id="kab-ea-0354"
+hint="Addad amaruz (EA) : sseqdec « tsiwant » deg umkan n « tasiwant » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tasusmi\b]i
+id="kab-ea-0355"
+hint="Addad amaruz (EA) : sseqdec « tsusmi » deg umkan n « tasusmi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taswiɛt\b]i
+id="kab-ea-0356"
+hint="Addad amaruz (EA) : sseqdec « teswiɛt » deg umkan n « taswiɛt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tatteffaḥt\b]i
+id="kab-ea-0357"
+hint="Addad amaruz (EA) : sseqdec « tetteffaḥt » deg umkan n « tatteffaḥt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tawacult\b]i
+id="kab-ea-0358"
+hint="Addad amaruz (EA) : sseqdec « twacult » deg umkan n « tawacult » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tawaɣit\b]i
+id="kab-ea-0359"
+hint="Addad amaruz (EA) : sseqdec « twaɣit » deg umkan n « tawaɣit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tawwurt\b]i
+id="kab-ea-0360"
+hint="Addad amaruz (EA) : sseqdec « tewwurt » deg umkan n « tawwurt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taxatemt\b]i
+id="kab-ea-0361"
+hint="Addad amaruz (EA) : sseqdec « txatemt » deg umkan n « taxatemt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taxxamt\b]i
+id="kab-ea-0362"
+hint="Addad amaruz (EA) : sseqdec « texxamt » deg umkan n « taxxamt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tayemmat\b]i
+id="kab-ea-0363"
+hint="Addad amaruz (EA) : sseqdec « tyemmat » deg umkan n « tayemmat » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tazeggaɣt\b]i
+id="kab-ea-0364"
+hint="Addad amaruz (EA) : sseqdec « tzeggaɣt » deg umkan n « tazeggaɣt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tazmert\b]i
+id="kab-ea-0365"
+hint="Addad amaruz (EA) : sseqdec « tezmert » deg umkan n « tazmert » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taɛeṣṣabt\b]i
+id="kab-ea-0366"
+hint="Addad amaruz (EA) : sseqdec « tɛeṣṣabt » deg umkan n « taɛeṣṣabt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taɛrabt\b]i
+id="kab-ea-0367"
+hint="Addad amaruz (EA) : sseqdec « teɛrabt » deg umkan n « taɛrabt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiɣawsiwin\b]i
+id="kab-ea-0368"
+hint="Addad amaruz (EA) : sseqdec « tɣawsiwin » deg umkan n « tiɣawsiwin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taḍṣa\b]i
+id="kab-ea-0369"
+hint="Addad amaruz (EA) : sseqdec « teḍṣa » deg umkan n « taḍṣa » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taḥanut\b]i
+id="kab-ea-0370"
+hint="Addad amaruz (EA) : sseqdec « tḥanut » deg umkan n « taḥanut » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taḥkayt\b]i
+id="kab-ea-0371"
+hint="Addad amaruz (EA) : sseqdec « teḥkayt » deg umkan n « taḥkayt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taṣebḥit\b]i
+id="kab-ea-0372"
+hint="Addad amaruz (EA) : sseqdec « tṣebḥit » deg umkan n « taṣebḥit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+taẓuri\b]i
+id="kab-ea-0373"
+hint="Addad amaruz (EA) : sseqdec « tẓuri » deg umkan n « taẓuri » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tibḥirt\b]i
+id="kab-ea-0374"
+hint="Addad amaruz (EA) : sseqdec « tebḥirt » deg umkan n « tibḥirt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tifratin\b]i
+id="kab-ea-0375"
+hint="Addad amaruz (EA) : sseqdec « tefratin » deg umkan n « tifratin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tifrat\b]i
+id="kab-ea-0376"
+hint="Addad amaruz (EA) : sseqdec « tefrat » deg umkan n « tifrat » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tigemmiwin\b]i
+id="kab-ea-0377"
+hint="Addad amaruz (EA) : sseqdec « tgemmiwin » deg umkan n « tigemmiwin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tigemmi\b]i
+id="kab-ea-0378"
+hint="Addad amaruz (EA) : sseqdec « tgemmi » deg umkan n « tigemmi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tigzi\b]i
+id="kab-ea-0379"
+hint="Addad amaruz (EA) : sseqdec « tegzi » deg umkan n « tigzi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tilawin\b]i
+id="kab-ea-0380"
+hint="Addad amaruz (EA) : sseqdec « tlawin » deg umkan n « tilawin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+times\b]i
+id="kab-ea-0381"
+hint="Addad amaruz (EA) : sseqdec « tmes » deg umkan n « times » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+timlilit\b]i
+id="kab-ea-0382"
+hint="Addad amaruz (EA) : sseqdec « temlilit » deg umkan n « timlilit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiqenṭert\b]i
+id="kab-ea-0383"
+hint="Addad amaruz (EA) : sseqdec « tqenṭert » deg umkan n « tiqenṭert » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiremt\b]i
+id="kab-ea-0384"
+hint="Addad amaruz (EA) : sseqdec « tremt » deg umkan n « tiremt » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tirmit\b]i
+id="kab-ea-0385"
+hint="Addad amaruz (EA) : sseqdec « termit » deg umkan n « tirmit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tislit\b]i
+id="kab-ea-0386"
+hint="Addad amaruz (EA) : sseqdec « teslit » deg umkan n « tislit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tixutert\b]i
+id="kab-ea-0387"
+hint="Addad amaruz (EA) : sseqdec « txutert » deg umkan n « tixutert » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiyita\b]i
+id="kab-ea-0388"
+hint="Addad amaruz (EA) : sseqdec « tyita » deg umkan n « tiyita » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tizlit\b]i
+id="kab-ea-0389"
+hint="Addad amaruz (EA) : sseqdec « tezlit » deg umkan n « tizlit » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiẓgi\b]i
+id="kab-ea-0390"
+hint="Addad amaruz (EA) : sseqdec « teẓgi » deg umkan n « tiẓgi » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+tiẓri\b]i
+id="kab-ea-0391"
+hint="Addad amaruz (EA) : sseqdec « teẓri » deg umkan n « tiẓri » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+uccanen\b]i
+id="kab-ea-0392"
+hint="Addad amaruz (EA) : sseqdec « wuccanen » deg umkan n « uccanen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+uccen\b]i
+id="kab-ea-0393"
+hint="Addad amaruz (EA) : sseqdec « wuccen » deg umkan n « uccen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+udayen\b]i
+id="kab-ea-0394"
+hint="Addad amaruz (EA) : sseqdec « wudayen » deg umkan n « udayen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+uday\b]i
+id="kab-ea-0395"
+hint="Addad amaruz (EA) : sseqdec « wuday » deg umkan n « uday » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+udem\b]i
+id="kab-ea-0396"
+hint="Addad amaruz (EA) : sseqdec « wudem » deg umkan n « udem » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+udmawan\b]i
+id="kab-ea-0397"
+hint="Addad amaruz (EA) : sseqdec « wudmawan » deg umkan n « udmawan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+uffir\b]i
+id="kab-ea-0398"
+hint="Addad amaruz (EA) : sseqdec « wuffir » deg umkan n « uffir » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ufrin\b]i
+id="kab-ea-0399"
+hint="Addad amaruz (EA) : sseqdec « wufrin » deg umkan n « ufrin » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+uglan\b]i
+id="kab-ea-0400"
+hint="Addad amaruz (EA) : sseqdec « wuglan » deg umkan n « uglan » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ugel\b]i
+id="kab-ea-0401"
+hint="Addad amaruz (EA) : sseqdec « wugel » deg umkan n « ugel » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ugur\b]i
+id="kab-ea-0402"
+hint="Addad amaruz (EA) : sseqdec « wugur » deg umkan n « ugur » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ulawen\b]i
+id="kab-ea-0403"
+hint="Addad amaruz (EA) : sseqdec « wulawen » deg umkan n « ulawen » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ul\b]i
+id="kab-ea-0404"
+hint="Addad amaruz (EA) : sseqdec « wul » deg umkan n « ul » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+umuɣ\b]i
+id="kab-ea-0405"
+hint="Addad amaruz (EA) : sseqdec « wumuɣ » deg umkan n « umuɣ » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+ungif\b]i
+id="kab-ea-0406"
+hint="Addad amaruz (EA) : sseqdec « wungif » deg umkan n « ungif » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+urti\b]i
+id="kab-ea-0407"
+hint="Addad amaruz (EA) : sseqdec « wurti » deg umkan n « urti » deffir n tenzeɣt."
+
+[(?u)\b(n|deg|seg|ɣer|ɣef|ar|s)\s+učči\b]i
+id="kab-ea-0408"
+hint="Addad amaruz (EA) : sseqdec « wučči » deg umkan n « učči » deffir n tenzeɣt."

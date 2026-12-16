@@ -1,0 +1,10 @@
+# Kabyle typography rules
+# License: GPLv3
+
+[ {2,}]
+id="kab-typo-double-space"
+hint="Snat n tallunin deg tefyirt."
+
+[(?u)[,;?!][^\s\d"»)\x5d]]
+id="kab-typo-missing-space-after-punct"
+hint="Rnu tallunt deffir n (, ; ? !)."

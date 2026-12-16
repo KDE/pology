@@ -1,0 +1,10 @@
+# Kabyle orthography rules
+# License: GPLv3
+
+[(?u)\b[a-zɛɣčǧḥṛṣṭẓḍ]+\s+(iw|ik|im|is|nneɣ|nwen|nsen|nsent|agi|ihin|nni)\b]i
+id="kab-ortho-detached-clitic"
+hint="Tira n tmaziɣt : tuqqna s ujerriḍ (-) i yimqimen d yisemlanen (amedya: -iw, -ik, -is, -a, -agi, -nni)."
+
+[(?u)\b([a-zɛɣčǧḥṛṣṭẓḍ]*3[a-zɛɣčǧḥṛṣṭẓḍ]+|[a-zɛɣčǧḥṛṣṭẓḍ]+3[a-zɛɣčǧḥṛṣṭẓḍ]*|[a-zɛɣčǧḥṛṣṭẓḍ]*(gh|tc|dj)[a-zɛɣčǧḥṛṣṭẓḍ]*)\b]i
+id="kab-ortho-nonstandard-digraph"
+hint="Sseqdec isekkilen unṣiben n tmaziɣt (ɛ, ɣ, č, ǧ) deg umkan n (3, gh, tc, dj)."

@@ -1,0 +1,37 @@
+# Kabyle terminology rules for KDE
+# License: GPLv3
+
+{\bfile\b}i
+id="kab-term-file"
+valid msgstr="(?u)\b([au]faylu|ifuyal)(-[a-zɛɣčǧḥṛṣṭẓḍ]+)?\b"
+hint="Sseqdec « afaylu » i « file »."
+
+{\bwindow\b}i
+id="kab-term-window"
+valid msgstr="(?u)\b([au]sfaylu|isfuyal)(-[a-zɛɣčǧḥṛṣṭẓḍ]+)?\b"
+hint="Sseqdec « asfaylu » i « window »."
+
+{\bcomputer\b}i
+id="kab-term-computer"
+valid msgstr="(?u)\b([au]selkim|iselkimen)(-[a-zɛɣčǧḥṛṣṭẓḍ]+)?\b"
+hint="Sseqdec « aselkim » i « computer »."
+
+{\blanguage\b}i
+id="kab-term-language"
+valid msgstr="(?u)\b(tutlayt|tutlayin)(-[a-zɛɣčǧḥṛṣṭẓḍ]+)?\b"
+hint="Sseqdec « tutlayt » i « language »."
+
+{\bimage\b}i
+id="kab-term-image"
+valid msgstr="(?u)\b(tugna|tugniwin)(-[a-zɛɣčǧḥṛṣṭẓḍ]+)?\b"
+hint="Sseqdec « tugna » i « image »."
+
+{\be-?mail\b}i
+id="kab-term-email"
+valid msgstr="(?u)\b(y?imayl|imaylen)(-[a-zɛɣčǧḥṛṣṭẓḍ]+)?\b"
+hint="Sseqdec « imayl » i « email »."
+
+{\bsearch\b}i
+id="kab-term-search"
+valid msgstr="(?u)\b([au]nadi|nadi[a-zɛɣčǧḥṛṣṭẓḍ]*|[yt]nadi[a-zɛɣčǧḥṛṣṭẓḍ]*|ttnadi[a-zɛɣčǧḥṛṣṭẓḍ]*)\b"
+hint="Sseqdec « anadi / nadi » i « search »."

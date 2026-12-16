@@ -1,0 +1,12 @@
+# Kabyle false character friends: Greek/Cyrillic lookalikes.
+# Detects wrong-script characters that resemble correct Kabyle letters.
+# License: GPLv3
+
+# Remove accelerators / access keys before matching.
+addFilterHook name="remove/remove-accel-msg-greedy" on="msg"
+
+# Catch any Greek or Cyrillic lookalike in Kabyle translations
+{[a-zA-Z]}i
+id="false-char-friend-kabyle"
+hint="False character friend: Greek or Cyrillic lookalike found in Kabyle translation. Check for wrong-script epsilon or gamma characters."
+valid !msgstr="[εΕγΓΣԐԑ]"
