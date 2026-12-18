@@ -191,6 +191,7 @@ class Sieve (object):
                             note=match["message"]
                         ))
                         report_msg_to_lokalize(msg, cat, cjoin(repls, "\n"))
+                    sys.stdout.flush()
         except socket.error:
             raise SieveError(_("@info",
                                "Cannot connect to LanguageTool server. "
