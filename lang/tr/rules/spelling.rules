@@ -1,0 +1,31 @@
+# Turkish spelling "guard" rules: they give 0 hits on the sample corpus and are
+# insurance for new contributions. Patterns are case-sensitive; [Xx] for the first letter.
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+
+include file="filter.include"
+
+*msgstr/[ýþðÝÞÐ\u0307\ufffd]|Ã[§¶¼¤©±£–œ‡]|Ä[±Ÿ°ž]|Å[ŸžŞ]/
+id="tr-broken-chars"
+hint="Bozuk karakter (ISO-8859-9/UTF-8 karışması): ý þ ð yerine ı ş ğ; birleşik nokta (U+0307) da hatadır."
+# Icelandic, Czech, Slovak... names contain these letters legitimately.
+valid msgid="[ýþðÝÞÐ]"
+
+*msgstr/\b(?:[Kk]ullanici|[Dd]osyasi|[Aa]yarlari|[Dd]egistir|[Dd]egisiklik|[Dd]egisken|[Oo]lustur|[Cc]alistir|[Ss]ecili|[Ss]ecenek|[Bb]aslat|[Aa]cilir|[Gg]ecmis|[Ss]ifre|[Gg]oster|[Gg]onder|[Hh]akkinda|[Cc]ikis|[Oo]zellik|[Oo]zel|[Gg]uvenlik|[Bb]aglanti|[Yy]azici|[Yy]azdir|[Gg]oruntu|[Gg]orsel|[Bb]ulunamadi|[Bb]asarisiz|[Ii]slem|[Yy]apilandir|[Kk]lasor|[Dd]uzenle|[Cc]ozunurluk|[Cc]izim|[Aa]raclar|[Gg]elismis)\w*/
+id="tr-asciified"
+hint="Aksansız (ASCII’ye çevrilmiş) Türkçe sözcük: ç ğ ı ö ş ü harflerini kullanın."
+
+*msgstr/\b(?:[Hh]iç bir|[Bb]ir çok(?! \w+l[ıiuü]\b)|[Yy]ada|[Bb]irşey|[Bb]irsey|[Hh]erkez|[Yy]anlız|[Gg]özardı|[Hh]ersey|[Hh]erşey|[Pp]ekçok|[Hh]içbirşey|[Yy]inede|[Hh]erhangibir)\b/
+id="tr-common-misspellings"
+hint="Yaygın yazım yanlışı: hiçbir, birçok, ya da, bir şey, herkes, yalnız, göz ardı, her şey, birçok, yine de, herhangi bir."
+
+*msgstr/,\s+(?:ve|ile)\b/
+id="tr-comma-before-and"
+hint="“, ve” / “, ile” öncesinde genelde virgül konmaz."
+# Off by default: a comma that closes an inserted clause before “ve” is correct Turkish.
+disabled
+
+*hook name="tr:checks/quote-balance" on="msgstr"
+id="tr-quote-balance"
+hint="Açılış (“) ve kapanış (”) tırnakları eşleşmiyor."
+clearFilters

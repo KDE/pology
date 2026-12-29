@@ -1,0 +1,58 @@
+# Optional rules (DISABLED by default). They were switched off because the sample showed a
+# deliberate practice or false positives; run one when needed like this:
+#   posieve check-rules -s rule:tr-period-missing ...
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+
+include file="filter.include"
+
+*msgid/\.\s*$/
+id="tr-period-missing"
+hint="Özgün metin “.” ile bitiyor, çeviri bitmiyor."
+valid msgstr="\.\s*$"
+disabled
+
+*msgstr/\.\s*$/
+id="tr-period-added"
+hint="Çeviri “.” ile bitiyor, özgün bitmiyor (ekip çoğu yerde bilerek ekliyor)."
+valid msgid="\.\s*$"
+disabled
+
+*msgstr/:\s*$/
+id="tr-colon-added"
+hint="Çeviriye “:” eklenmiş (etiketlerde bilinçli)."
+valid msgid=":\s*$"
+disabled
+
+*msgstr/…\s*$/
+id="tr-ellipsis-added"
+hint="Çeviriye “…” eklenmiş (ilerleme iletilerinde bilinçli)."
+valid msgid="(?:…|\.\.\.)\s*$"
+disabled
+
+*msgstr/(?<=\S) - (?=\S)/
+id="tr-spaced-hyphen"
+hint="Boşluklu tire yerine – / — kullanılabilir (çoğu isabet formül/tanımlayıcı)."
+disabled
+
+*msgstr/\b\d+-\d+\b/
+id="tr-hyphen-range"
+hint="Sayı aralığında kısa tire yerine en tire (0–360)."
+disabled
+
+*msgstr/>=|<=|!=|\b\d+ x \d+\b/
+id="tr-math-symbol"
+hint="≥ ≤ ≠ × simgelerini kullanın."
+disabled
+
+*hook name="tr:checks/placeholder-match" on="msgstr"
+id="tr-placeholder-match"
+hint="Yer tutucu kümesi özgünle uyuşmuyor (msgfmt/Lokalize zaten denetler)."
+clearFilters
+disabled
+
+*hook name="tr:checks/tag-match" on="msgstr"
+id="tr-tag-match"
+hint="Etiket kümesi özgünle uyuşmuyor (çoğu bilinçli, örn. <br> atma)."
+clearFilters
+disabled

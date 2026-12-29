@@ -1,0 +1,27 @@
+# Rules for .desktop / .json / appdata (itstool) translations.
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+#
+# Name/GenericName: Title Case. Comment/Description/summary: sentence case.
+# The hooks check the context (msgctxt) and the (itstool) comment themselves.
+
+*hook name="tr:checks/title-case-name" on="msgstr"
+id="tr-title-case-name"
+hint="Name/GenericName çevirisi Başlık Düzeninde olmalı (her anlamlı sözcük büyük harfle başlar)."
+clearFilters
+
+*hook name="tr:checks/sentence-case-description" on="msgstr"
+id="tr-sentence-case-description"
+hint="Comment/Description/özet çevirisi Cümle Düzeninde olmalı."
+clearFilters
+
+*hook name="tr:checks/query-unchanged" on="msgstr"
+id="tr-query-unchanged"
+hint="Query bağlamı çevrilmez."
+clearFilters
+
+*msgid/;\s*$/
+id="tr-keywords-semicolon"
+hint="Keywords “;” ile bitmeli."
+valid !ctx="^(?:X-KDE-)?Keywords$"
+valid msgstr=";\s*$"

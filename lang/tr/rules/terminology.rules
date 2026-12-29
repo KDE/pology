@@ -1,0 +1,1898 @@
+# Terminology of the KDE Turkish team: when the English term occurs, its Turkish equivalent is expected.
+# GENERATED from the team's TBX glossary (l10n-kf6/tr, lokalize/terms.tbx); do not edit by hand.
+# Source: TBX + KDE Turkish corpus; every term has conformance >= %95 and n >= 20 (short texts).
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+
+include file="filter.include"
+
+*msgid/(?<![A-Za-z])(?:[aA]ctive)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-active"
+hint="Terminoloji: “active” → etkin"
+valid msgstr="(?:[eE][tT][kK][iİ])"
+valid msgstr="[aA]ctive"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]dd)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-add"
+hint="Terminoloji: “add” → ekle"
+valid msgstr="(?:[eE][kK][lL][eE])"
+valid msgstr="[aA]dd"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]dvanced)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-advanced"
+hint="Terminoloji: “advanced” → gelişmiş"
+valid msgstr="(?:[gG][eE][lL][iİ][şŞ][mM][iİ])"
+valid msgstr="[aA]dvanced"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]lgorithm)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-algorithm"
+hint="Terminoloji: “algorithm” → algoritma"
+valid msgstr="(?:[aA][lL][gG][oO][rR][iİ][tT][mM])"
+valid msgstr="[aA]lgorithm"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]nimation)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-animation"
+hint="Terminoloji: “animation” → canlandırma"
+valid msgstr="(?:[cC][aA][nN][lL][aA][nN][dD][ıI][rR][mM])"
+valid msgstr="[aA]nimation"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]pply)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-apply"
+hint="Terminoloji: “apply” → uygula"
+valid msgstr="(?:[uU][yY][gG][uU][lL])"
+valid msgstr="[aA]pply"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]rchive)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-archive"
+hint="Terminoloji: “archive” → arşiv"
+valid msgstr="(?:[aA][rR][şŞ][iİ])"
+valid msgstr="[aA]rchive"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]rea)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-area"
+hint="Terminoloji: “area” → alan"
+valid msgstr="(?:[aA][lL][aA][nN]|[bB][öÖ][lL][gG][eE])"
+valid msgstr="[aA]rea"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]rrow)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-arrow"
+hint="Terminoloji: “arrow” → ok"
+valid msgstr="(?:[oO][kK])"
+valid msgstr="[aA]rrow"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]ssign)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-assign"
+hint="Terminoloji: “assign” → ata"
+valid msgstr="(?:[aA][tT][aA])"
+valid msgstr="[aA]ssign"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]udio)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-audio"
+hint="Terminoloji: “audio” → ses"
+valid msgstr="(?:[sS][eE][sS])"
+valid msgstr="[aA]udio"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]utomatic)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-automatic"
+hint="Terminoloji: “automatic” → otomatik / kendiliğinden"
+valid msgstr="(?:[oO][tT][oO][mM][aA][tT][iİ]|[kK][eE][nN][dD][iİ][lL][iİ][ğĞ][iİ][nN][dD][eE])"
+valid msgstr="[aA]utomatic"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]xis)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-axis"
+hint="Terminoloji: “axis” → eksen"
+valid msgstr="(?:[eE][kK][sS][eE])"
+valid msgstr="[aA]xis"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]ackground)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-background"
+hint="Terminoloji: “background” → arka plan"
+valid msgstr="(?:[aA][rR][kK][aA]\ [pP][lL][aA])"
+valid msgstr="[bB]ackground"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]ar)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-bar"
+hint="Terminoloji: “bar” → çubuk"
+valid msgstr="(?:[çÇ][uU][bB][uU])"
+valid msgstr="[bB]ar"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]ehavior)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-behavior"
+hint="Terminoloji: “behavior” → davranış"
+valid msgstr="(?:[dD][aA][vV][rR][aA][nN][ıI])"
+valid msgstr="[bB]ehavior"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]it)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-bit"
+hint="Terminoloji: “bit” → bit"
+valid msgstr="(?:[bB][iİ][tT]|[bB][iİ][dD])"
+valid msgstr="[bB]it"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+valid msgid="\b[aA] (?:little )?bit\b"
+
+*msgid/(?<![A-Za-z])(?:[bB]lank)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-blank"
+hint="Terminoloji: “blank” → boş"
+valid msgstr="(?:[bB][oO][şŞ])"
+valid msgstr="[bB]lank"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]lur)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-blur"
+hint="Terminoloji: “blur” → bulanıklaştır / bulanıklık"
+valid msgstr="(?:[bB][uU][lL][aA][nN][ıI][kK][lL][aA][şŞ][tT][ıI]|[bB][uU][lL][aA][nN][ıI][kK][lL][ıI])"
+valid msgstr="[bB]lur"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]ox)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-box"
+hint="Terminoloji: “box” → kutu"
+valid msgstr="(?:[kK][uU][tT][uU])"
+valid msgstr="[bB]ox"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]rowser)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-browser"
+hint="Terminoloji: “browser” → tarayıcı"
+valid msgstr="(?:[tT][aA][rR][aA][yY][ıI][cC])"
+valid msgstr="[bB]rowser"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]ug)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-bug"
+hint="Terminoloji: “bug” → hata"
+valid msgstr="(?:[hH][aA][tT][aA])"
+valid msgstr="[bB]ug"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[bB]utton)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-button"
+hint="Terminoloji: “button” → düğme"
+valid msgstr="(?:[dD][üÜ][ğĞ][mM])"
+valid msgstr="[bB]utton"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ache)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-cache"
+hint="Terminoloji: “cache” → ön bellek"
+valid msgstr="(?:[öÖ][nN]\ [bB][eE][lL][lL][eE])"
+valid msgstr="[cC]ache"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]alculate)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-calculate"
+hint="Terminoloji: “calculate” → hesapla"
+valid msgstr="(?:[hH][eE][sS][aA][pP][lL])"
+valid msgstr="[cC]alculate"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]amera)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-camera"
+hint="Terminoloji: “camera” → kamera"
+valid msgstr="(?:[kK][aA][mM][eE][rR])"
+valid msgstr="[cC]amera"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]apture)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-capture"
+hint="Terminoloji: “capture” → yakala / çekim"
+valid msgstr="(?:[yY][aA][kK][aA][lL]|[çÇ][eE][kK][iİ])"
+valid msgstr="[cC]apture"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ell)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-cell"
+hint="Terminoloji: “cell” → hücre"
+valid msgstr="(?:[hH][üÜ][cC][rR])"
+valid msgstr="[cC]ell"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]hannel)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-channel"
+hint="Terminoloji: “channel” → kanal"
+valid msgstr="(?:[kK][aA][nN][aA])"
+valid msgstr="[cC]hannel"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]haracter)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-character"
+hint="Terminoloji: “character” → karakter"
+valid msgstr="(?:[kK][aA][rR][aA][kK][tT][eE])"
+valid msgstr="[cC]haracter"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]hoose)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-choose"
+hint="Terminoloji: “choose” → seç"
+valid msgstr="(?:[sS][eE][çÇ]|[sS][eE][cC])"
+valid msgstr="[cC]hoose"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]lock)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-clock"
+hint="Terminoloji: “clock” → saat"
+valid msgstr="(?:[sS][aA][aA][tT]|[sS][aA][aA][dD])"
+valid msgstr="[cC]lock"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]olumn)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-column"
+hint="Terminoloji: “column” → sütun"
+valid msgstr="(?:[sS][üÜ][tT][uU])"
+valid msgstr="[cC]olumn"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]omma)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-comma"
+hint="Terminoloji: “comma” → virgül"
+valid msgstr="(?:[vV][iİ][rR][gG][üÜ])"
+valid msgstr="[cC]omma"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ommand)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-command"
+hint="Terminoloji: “command” → komut"
+valid msgstr="(?:[kK][oO][mM][uU])"
+valid msgstr="[cC]ommand"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ompatibility)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-compatibility"
+hint="Terminoloji: “compatibility” → uyumluluk"
+valid msgstr="(?:[uU][yY][uU][mM][lL][uU][lL][uU])"
+valid msgstr="[cC]ompatibility"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ompatible)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-compatible"
+hint="Terminoloji: “compatible” → uyumlu"
+valid msgstr="(?:[uU][yY][uU][mM][lL])"
+valid msgstr="[cC]ompatible"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]omponent)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-component"
+hint="Terminoloji: “component” → bileşen"
+valid msgstr="(?:[bB][iİ][lL][eE][şŞ][eE])"
+valid msgstr="[cC]omponent"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ompress)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-compress"
+hint="Terminoloji: “compress” → sıkıştır"
+valid msgstr="(?:[sS][ıI][kK][ıI][şŞ][tT][ıI])"
+valid msgstr="[cC]ompress"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ompression)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-compression"
+hint="Terminoloji: “compression” → sıkıştırma"
+valid msgstr="(?:[sS][ıI][kK][ıI][şŞ][tT][ıI][rR][mM])"
+valid msgstr="[cC]ompression"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]omputer)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-computer"
+hint="Terminoloji: “computer” → bilgisayar"
+valid msgstr="(?:[bB][iİ][lL][gG][iİ][sS][aA][yY][aA])"
+valid msgstr="[cC]omputer"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]onfiguration)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-configuration"
+hint="Terminoloji: “configuration” → yapılandırma"
+valid msgstr="(?:[yY][aA][pP][ıI][lL][aA][nN][dD][ıI][rR][mM])"
+valid msgstr="[cC]onfiguration"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]onfigure)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-configure"
+hint="Terminoloji: “configure” → yapılandır"
+valid msgstr="(?:[yY][aA][pP][ıI][lL][aA][nN][dD][ıI])"
+valid msgstr="[cC]onfigure"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]onnection)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-connection"
+hint="Terminoloji: “connection” → bağlantı"
+valid msgstr="(?:[bB][aA][ğĞ][lL][aA][nN][tT])"
+valid msgstr="[cC]onnection"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ontrast)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-contrast"
+hint="Terminoloji: “contrast” → karşıtlık"
+valid msgstr="(?:[kK][aA][rR][şŞ][ıI][tT][lL][ıI])"
+valid msgstr="[cC]ontrast"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]onvert)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-convert"
+hint="Terminoloji: “convert” → dönüştür"
+valid msgstr="(?:[dD][öÖ][nN][üÜ][şŞ][tT][üÜ]|[çÇ][eE][vV][iİ][rR])"
+valid msgstr="[cC]onvert"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]opy)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-copy"
+hint="Terminoloji: “copy” → kopya / kopyalamak"
+valid msgstr="(?:[kK][oO][pP][yY])"
+valid msgstr="[cC]opy"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]reate)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-create"
+hint="Terminoloji: “create” → oluştur"
+valid msgstr="(?:[oO][lL][uU][şŞ][tT][uU])"
+valid msgstr="[cC]reate"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ursor)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-cursor"
+hint="Terminoloji: “cursor” → imleç"
+valid msgstr="(?:[iİ][mM][lL][eE])"
+valid msgstr="[cC]ursor"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ustom)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-custom"
+hint="Terminoloji: “custom” → özel"
+valid msgstr="(?:[öÖ][zZ][eE][lL])"
+valid msgstr="[cC]ustom"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[cC]ut)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-cut"
+hint="Terminoloji: “cut” → kes"
+valid msgstr="(?:[kK][eE][sS])"
+valid msgstr="[cC]ut"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]ata)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-data"
+hint="Terminoloji: “data” → veri"
+valid msgstr="(?:[vV][eE][rR][iİ])"
+valid msgstr="[dD]ata"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]atabase)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-database"
+hint="Terminoloji: “database” → veri tabanı"
+valid msgstr="(?:[vV][eE][rR][iİ]\ [tT][aA][bB][aA][nN])"
+valid msgstr="[dD]atabase"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]ebug)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-debug"
+hint="Terminoloji: “debug” → hata ayıkla"
+valid msgstr="(?:[hH][aA][tT][aA]\ [aA][yY][ıI][kK][lL]|[aA][yY][ıI][kK][lL][aA])"
+valid msgstr="[dD]ebug"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]efault)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-default"
+hint="Terminoloji: “default” → varsayılan"
+valid msgstr="(?:[vV][aA][rR][sS][aA][yY][ıI][lL][aA])"
+valid msgstr="[dD]efault"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]efine)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-define"
+hint="Terminoloji: “define” → tanımla"
+valid msgstr="(?:[tT][aA][nN][ıI][mM][lL]|[bB][eE][lL][iİ][rR][tT]|[bB][eE][lL][iİ][rR][lL][eE])"
+valid msgstr="[dD]efine"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]elete)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-delete"
+hint="Terminoloji: “delete” → sil"
+valid msgstr="(?:[sS][iİ][lL])"
+valid msgstr="[dD]elete"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]epth)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-depth"
+hint="Terminoloji: “depth” → derinlik"
+valid msgstr="(?:[dD][eE][rR][iİ][nN][lL][iİ])"
+valid msgstr="[dD]epth"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]esktop)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-desktop"
+hint="Terminoloji: “desktop” → masaüstü"
+valid msgstr="(?:[mM][aA][sS][aA][üÜ][sS][tT])"
+valid msgstr="[dD]esktop"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]evice)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-device"
+hint="Terminoloji: “device” → aygıt"
+valid msgstr="(?:[aA][yY][gG][ıI])"
+valid msgstr="[dD]evice"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]irectory)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-directory"
+hint="Terminoloji: “directory” → dizin"
+valid msgstr="(?:[dD][iİ][zZ][iİ])"
+valid msgstr="[dD]irectory"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]isk)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-disk"
+hint="Terminoloji: “disk” → disk"
+valid msgstr="(?:[dD][iİ][sS][kK]|[dD][iİ][sS][ğĞ])"
+valid msgstr="[dD]isk"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]isplay)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-display"
+hint="Terminoloji: “display” → görüntüle / görüntü / ekran"
+valid msgstr="(?:[eE][kK][rR][aA]|[gG][öÖ][sS][tT][eE][rR]|[gG][öÖ][rR][üÜ][nN])"
+valid msgstr="[dD]isplay"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]istribute)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-distribute"
+hint="Terminoloji: “distribute” → dağıt"
+valid msgstr="(?:[dD][aA][ğĞ][ıI])"
+valid msgstr="[dD]istribute"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]ocument)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-document"
+hint="Terminoloji: “document” → belge"
+valid msgstr="(?:[bB][eE][lL][gG])"
+valid msgstr="[dD]ocument"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]ownload)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-download"
+hint="Terminoloji: “download” → indir"
+valid msgstr="(?:[iİ][nN][dD][iİ])"
+valid msgstr="[dD]ownload"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[dD]river)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-driver"
+hint="Terminoloji: “driver” → sürücü"
+valid msgstr="(?:[sS][üÜ][rR][üÜ][cC])"
+valid msgstr="[dD]river"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]ditor)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-editor"
+hint="Terminoloji: “editor” → düzenleyici"
+valid msgstr="(?:[dD][üÜ][zZ][eE][nN][lL][eE][yY][iİ][cC])"
+valid msgstr="[eE]ditor"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]ffect)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-effect"
+hint="Terminoloji: “effect” → efekt / etki"
+valid msgstr="(?:[eE][fF][eE][kK]|[eE][tT][kK][iİ])"
+valid msgstr="[eE]ffect"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]nabled)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-enabled"
+hint="Terminoloji: “enabled” → etkin"
+valid msgstr="(?:[eE][tT][kK][iİ])"
+valid msgstr="[eE]nabled"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]ngine)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-engine"
+hint="Terminoloji: “engine” → işletke"
+valid msgstr="(?:[iİ][şŞ][lL][eE][tT][kK]|[mM][oO][tT][oO][rR])"
+valid msgstr="[eE]ngine"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]nter)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-enter"
+hint="Terminoloji: “enter” → gir"
+valid msgstr="(?:[gG][iİ][rR]|[yY][aA][zZ])"
+valid msgstr="[eE]nter"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]nvironment)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-environment"
+hint="Terminoloji: “environment” → ortam / çevre"
+valid msgstr="(?:[oO][rR][tT][aA]|[çÇ][eE][vV][rR])"
+valid msgstr="[eE]nvironment"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]rase)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-erase"
+hint="Terminoloji: “erase” → sil"
+valid msgstr="(?:[sS][iİ][lL])"
+valid msgstr="[eE]rase"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]rror)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-error"
+hint="Terminoloji: “error” → hata"
+valid msgstr="(?:[hH][aA][tT][aA])"
+valid msgstr="[eE]rror"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]vent)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-event"
+hint="Terminoloji: “event” → olay / etkinlik"
+valid msgstr="(?:[oO][lL][aA][yY]|[eE][tT][kK][iİ][nN][lL][iİ])"
+valid msgstr="[eE]vent"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]xecute)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-execute"
+hint="Terminoloji: “execute” → yürüt"
+valid msgstr="(?:[yY][üÜ][rR][üÜ]|[çÇ][aA][lL][ıI][şŞ][tT][ıI][rR])"
+valid msgstr="[eE]xecute"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]xit)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-exit"
+hint="Terminoloji: “exit” → çık"
+valid msgstr="(?:[çÇ][ıI][kK]|[çÇ][ıI][ğĞ])"
+valid msgstr="[eE]xit"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]xpand)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-expand"
+hint="Terminoloji: “expand” → genişlet"
+valid msgstr="(?:[gG][eE][nN][iİ][şŞ][lL][eE])"
+valid msgstr="[eE]xpand"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]xport)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-export"
+hint="Terminoloji: “export” → dışa aktar"
+valid msgstr="(?:[dD][ıI][şŞ][aA]\ [aA][kK][tT][aA]|[aA][kK][tT][aA][rR])"
+valid msgstr="[eE]xport"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]xtension)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-extension"
+hint="Terminoloji: “extension” → uzantı / eklenti"
+valid msgstr="(?:[uU][zZ][aA][nN][tT]|[eE][kK][lL][eE][nN][tT]|[gG][eE][nN][iİ][şŞ][lL][eE])"
+valid msgstr="[eE]xtension"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]xternal)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-external"
+hint="Terminoloji: “external” → dış / haricî"
+valid msgstr="(?:[dD][ıI][şŞ]|[hH][aA][rR][iİ][cC])"
+valid msgstr="[eE]xternal"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[fF]ield)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-field"
+hint="Terminoloji: “field” → alan"
+valid msgstr="(?:[aA][lL][aA][nN])"
+valid msgstr="[fF]ield"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[fF]ile)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-file"
+hint="Terminoloji: “file” → dosya"
+valid msgstr="(?:[dD][oO][sS][yY])"
+valid msgstr="[fF]ile"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[fF]ind)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-find"
+hint="Terminoloji: “find” → bul"
+valid msgstr="(?:[bB][uU][lL]|[aA][rR][aA])"
+valid msgstr="[fF]ind"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[fF]older)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-folder"
+hint="Terminoloji: “folder” → klasör"
+valid msgstr="(?:[kK][lL][aA][sS][öÖ])"
+valid msgstr="[fF]older"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[fF]rame)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-frame"
+hint="Terminoloji: “frame” → çerçeve / kare"
+valid msgstr="(?:[çÇ][eE][rR][çÇ][eE][vV]|[kK][aA][rR][eE])"
+valid msgstr="[fF]rame"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[fF]requency)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-frequency"
+hint="Terminoloji: “frequency” → frekans / sıklık"
+valid msgstr="(?:[fF][rR][eE][kK][aA][nN]|[sS][ıI][kK][lL][ıI])"
+valid msgstr="[fF]requency"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[gG]eneric)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-generic"
+hint="Terminoloji: “generic” → genel"
+valid msgstr="(?:[gG][eE][nN][eE])"
+valid msgstr="[gG]eneric"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[gG]raph)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-graph"
+hint="Terminoloji: “graph” → grafik / çizelge"
+valid msgstr="(?:[gG][rR][aA][fF][iİ]|[çÇ][iİ][zZ][eE][lL][gG])"
+valid msgstr="[gG]raph"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[gG]roup)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-group"
+hint="Terminoloji: “group” → grup / gruplandır"
+valid msgstr="(?:[gG][rR][uU][pP]|[gG][rR][uU][bB])"
+valid msgstr="[gG]roup"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[hH]ide)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-hide"
+hint="Terminoloji: “hide” → gizle"
+valid msgstr="(?:[gG][iİ][zZ][lL])"
+valid msgstr="[hH]ide"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]con)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-icon"
+hint="Terminoloji: “icon” → simge"
+valid msgstr="(?:[sS][iİ][mM][gG])"
+valid msgstr="[iI]con"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]gnore)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-ignore"
+hint="Terminoloji: “ignore” → yok say"
+valid msgstr="(?:[yY][oO][kK]\ [sS][aA])"
+valid msgstr="[iI]gnore"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]mage)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-image"
+hint="Terminoloji: “image” → görsel"
+valid msgstr="(?:[gG][öÖ][rR][sS][eE]|[kK][aA][lL][ıI][pP]|[kK][aA][lL][ıI][bB]|[gG][öÖ][rR][üÜ][nN][tT])"
+valid msgstr="[iI]mage"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]mport)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-import"
+hint="Terminoloji: “import” → içe aktar"
+valid msgstr="(?:[iİ][çÇ][eE]\ [aA][kK][tT][aA]|[aA][kK][tT][aA][rR])"
+valid msgstr="[iI]mport"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]nch)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-inch"
+hint="Terminoloji: “inch” → inç"
+valid msgstr="(?:[iİ][nN][çÇ]|[iİ][nN][cC])"
+valid msgstr="[iI]nch"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]ncrease)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-increase"
+hint="Terminoloji: “increase” → artır"
+valid msgstr="(?:[aA][rR][tT]|[yY][üÜ][kK][sS][eE][lL])"
+valid msgstr="[iI]ncrease"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]nformation)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-information"
+hint="Terminoloji: “information” → bilgi"
+valid msgstr="(?:[bB][iİ][lL][gG])"
+valid msgstr="[iI]nformation"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]nput)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-input"
+hint="Terminoloji: “input” → girdi / giriş"
+valid msgstr="(?:[gG][iİ][rR][dD]|[gG][iİ][rR][iİ])"
+valid msgstr="[iI]nput"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]nstall)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-install"
+hint="Terminoloji: “install” → kur"
+valid msgstr="(?:[kK][uU][rR])"
+valid msgstr="[iI]nstall"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]nteger)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-integer"
+hint="Terminoloji: “integer” → tam sayı"
+valid msgstr="(?:[tT][aA][mM]\ [sS][aA][yY])"
+valid msgstr="[iI]nteger"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]ntensity)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-intensity"
+hint="Terminoloji: “intensity” → yoğunluk"
+valid msgstr="(?:[yY][oO][ğĞ][uU][nN][lL][uU])"
+valid msgstr="[iI]ntensity"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]nvalid)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-invalid"
+hint="Terminoloji: “invalid” → geçersiz"
+valid msgstr="(?:[gG][eE][çÇ][eE][rR][sS][iİ])"
+valid msgstr="[iI]nvalid"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[iI]tem)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-item"
+hint="Terminoloji: “item” → öge / madde"
+valid msgstr="(?:[öÖ][gG][eE]|[mM][aA][dD][dD])"
+valid msgstr="[iI]tem"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[kK]ey)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-key"
+hint="Terminoloji: “key” → düğme / anahtar"
+valid msgstr="(?:[dD][üÜ][ğĞ][mM]|[aA][nN][aA][hH][tT][aA]|[tT][uU][şŞ])"
+valid msgstr="[kK]ey"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]abel)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-label"
+hint="Terminoloji: “label” → etiket"
+valid msgstr="(?:[eE][tT][iİ][kK][eE])"
+valid msgstr="[lL]abel"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]anguage)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-language"
+hint="Terminoloji: “language” → dil"
+valid msgstr="(?:[dD][iİ][lL])"
+valid msgstr="[lL]anguage"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]aunch)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-launch"
+hint="Terminoloji: “launch” → başlat"
+valid msgstr="(?:[bB][aA][şŞ][lL][aA]|[çÇ][aA][lL][ıI][şŞ][tT][ıI][rR])"
+valid msgstr="[lL]aunch"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ayer)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-layer"
+hint="Terminoloji: “layer” → katman"
+valid msgstr="(?:[kK][aA][tT][mM][aA])"
+valid msgstr="[lL]ayer"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ayout)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-layout"
+hint="Terminoloji: “layout” → düzen / yerleşim / ana hat"
+valid msgstr="(?:[dD][üÜ][zZ][eE]|[yY][eE][rR][lL][eE][şŞ][iİ]|[aA][nN][aA]\ [hH][aA])"
+valid msgstr="[lL]ayout"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ength)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-length"
+hint="Terminoloji: “length” → boy / uzunluk"
+valid msgstr="(?:[bB][oO][yY]|[uU][zZ][uU][nN][lL][uU]|[uU][zZ][aA][kK][lL]|[sS][üÜ][rR][eE])"
+valid msgstr="[lL]ength"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]icense)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-license"
+hint="Terminoloji: “license” → lisans"
+valid msgstr="(?:[lL][iİ][sS][aA][nN])"
+valid msgstr="[lL]icense"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ine)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-line"
+hint="Terminoloji: “line” → satır / çizgi / hat"
+valid msgstr="(?:[sS][aA][tT][ıI]|[çÇ][iİ][zZ][gG]|[hH][aA][tT]|[hH][aA][dD]|[dD][oO][ğĞ][rR][uU])"
+valid msgstr="[lL]ine"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ink)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-link"
+hint="Terminoloji: “link” → bağlantı"
+valid msgstr="(?:[bB][aA][ğĞ])"
+valid msgstr="[lL]ink"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ist)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-list"
+hint="Terminoloji: “list” → liste"
+valid msgstr="(?:[lL][iİ][sS][tT])"
+valid msgstr="[lL]ist"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]oad)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-load"
+hint="Terminoloji: “load” → yükle"
+valid msgstr="(?:[yY][üÜ][kK])"
+valid msgstr="[lL]oad"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ocal)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-local"
+hint="Terminoloji: “local” → yerel"
+valid msgstr="(?:[yY][eE][rR][eE])"
+valid msgstr="[lL]ocal"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]ocation)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-location"
+hint="Terminoloji: “location” → konum"
+valid msgstr="(?:[kK][oO][nN][uU]|[yY][eE][rR])"
+valid msgstr="[lL]ocation"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]anage)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-manage"
+hint="Terminoloji: “manage” → yönet"
+valid msgstr="(?:[yY][öÖ][nN][eE])"
+valid msgstr="[mM]anage"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]anager)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-manager"
+hint="Terminoloji: “manager” → yönetici"
+valid msgstr="(?:[yY][öÖ][nN][eE][tT][iİ][cC])"
+valid msgstr="[mM]anager"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]emory)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-memory"
+hint="Terminoloji: “memory” → bellek"
+valid msgstr="(?:[bB][eE][lL][lL][eE])"
+valid msgstr="[mM]emory"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]enu)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-menu"
+hint="Terminoloji: “menu” → menü"
+valid msgstr="(?:[mM][eE][nN][üÜ])"
+valid msgstr="[mM]enu"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]erge)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-merge"
+hint="Terminoloji: “merge” → birleştir"
+valid msgstr="(?:[bB][iİ][rR][lL][eE][şŞ][tT][iİ])"
+valid msgstr="[mM]erge"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]essage)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-message"
+hint="Terminoloji: “message” → ileti"
+valid msgstr="(?:[iİ][lL][eE][tT])"
+valid msgstr="[mM]essage"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]ethod)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-method"
+hint="Terminoloji: “method” → yöntem"
+valid msgstr="(?:[yY][öÖ][nN][tT][eE])"
+valid msgstr="[mM]ethod"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]ode)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-mode"
+hint="Terminoloji: “mode” → kip"
+valid msgstr="(?:[kK][iİ][pP]|[kK][iİ][bB])"
+valid msgstr="[mM]ode"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]odule)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-module"
+hint="Terminoloji: “module” → birim / modül"
+valid msgstr="(?:[bB][iİ][rR][iİ]|[mM][oO][dD][üÜ])"
+valid msgstr="[mM]odule"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[mM]ouse)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-mouse"
+hint="Terminoloji: “mouse” → fare"
+valid msgstr="(?:[fF][aA][rR][eE])"
+valid msgstr="[mM]ouse"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[nN]ame)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-name"
+hint="Terminoloji: “name” → ad"
+valid msgstr="(?:[aA][dD])"
+valid msgstr="[nN]ame"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+valid msgid="(?:[dD]omain|[hH]ost|[uU]ser|[nN]ick) ?[nN]ame"
+
+*msgid/(?<![A-Za-z])(?:[nN]ode)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-node"
+hint="Terminoloji: “node” → düğüm"
+valid msgstr="(?:[dD][üÜ][ğĞ][üÜ])"
+valid msgstr="[nN]ode"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[oO]bject)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-object"
+hint="Terminoloji: “object” → nesne"
+valid msgstr="(?:[nN][eE][sS][nN])"
+valid msgstr="[oO]bject"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[oO]pacity)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-opacity"
+hint="Terminoloji: “opacity” → matlık"
+valid msgstr="(?:[mM][aA][tT][lL][ıI])"
+valid msgstr="[oO]pacity"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[oO]pen)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-open"
+hint="Terminoloji: “open” → aç"
+valid msgstr="(?:[aA][çÇ])"
+valid msgstr="[oO]pen"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[oO]peration)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-operation"
+hint="Terminoloji: “operation” → işlem"
+valid msgstr="(?:[iİ][şŞ][lL][eE])"
+valid msgstr="[oO]peration"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[oO]ption)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-option"
+hint="Terminoloji: “option” → seçenek"
+valid msgstr="(?:[sS][eE][çÇ][eE][nN][eE])"
+valid msgstr="[oO]ption"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[oO]verwrite)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-overwrite"
+hint="Terminoloji: “overwrite” → üzerine yaz"
+valid msgstr="(?:[üÜ][zZ][eE][rR][iİ][nN][eE]\ [yY][aA])"
+valid msgstr="[oO]verwrite"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]age)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-page"
+hint="Terminoloji: “page” → sayfa"
+valid msgstr="(?:[sS][aA][yY][fF])"
+valid msgstr="[pP]age"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]aint)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-paint"
+hint="Terminoloji: “paint” → boya"
+valid msgstr="(?:[bB][oO][yY][aA]|[çÇ][iİ][zZ])"
+valid msgstr="[pP]aint"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]alette)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-palette"
+hint="Terminoloji: “palette” → palet"
+valid msgstr="(?:[pP][aA][lL][eE])"
+valid msgstr="[pP]alette"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]arallel)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-parallel"
+hint="Terminoloji: “parallel” → paralel"
+valid msgstr="(?:[pP][aA][rR][aA][lL][eE])"
+valid msgstr="[pP]arallel"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]arameter)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-parameter"
+hint="Terminoloji: “parameter” → parametre"
+valid msgstr="(?:[pP][aA][rR][aA][mM][eE][tT][rR])"
+valid msgstr="[pP]arameter"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]assword)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-password"
+hint="Terminoloji: “password” → parola"
+valid msgstr="(?:[pP][aA][rR][oO][lL])"
+valid msgstr="[pP]assword"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]aste)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-paste"
+hint="Terminoloji: “paste” → yapıştır"
+valid msgstr="(?:[yY][aA][pP][ıI][şŞ][tT][ıI])"
+valid msgstr="[pP]aste"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]ath)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-path"
+hint="Terminoloji: “path” → yol"
+valid msgstr="(?:[yY][oO][lL])"
+valid msgstr="[pP]ath"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]ixel)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-pixel"
+hint="Terminoloji: “pixel” → piksel / imgecik / benek"
+valid msgstr="(?:[pP][iİ][kK][sS][eE]|[iİ][mM][gG][eE][cC][iİ]|[bB][eE][nN][eE])"
+valid msgstr="[pP]ixel"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]lugin)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-plugin"
+hint="Terminoloji: “plugin” → eklenti"
+valid msgstr="(?:[eE][kK][lL][eE][nN][tT])"
+valid msgstr="[pP]lugin"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]osition)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-position"
+hint="Terminoloji: “position” → konum"
+valid msgstr="(?:[kK][oO][nN][uU]|[yY][eE][rR])"
+valid msgstr="[pP]osition"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]review)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-preview"
+hint="Terminoloji: “preview” → ön izle"
+valid msgstr="(?:[öÖ][nN]\ [iİ][zZ][lL])"
+valid msgstr="[pP]review"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]rimary)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-primary"
+hint="Terminoloji: “primary” → birincil / ana"
+valid msgstr="(?:[bB][iİ][rR][iİ][nN][cC][iİ]|[aA][nN][aA])"
+valid msgstr="[pP]rimary"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]riority)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-priority"
+hint="Terminoloji: “priority” → öncelik"
+valid msgstr="(?:[öÖ][nN][cC][eE][lL][iİ])"
+valid msgstr="[pP]riority"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]rofile)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-profile"
+hint="Terminoloji: “profile” → profil"
+valid msgstr="(?:[pP][rR][oO][fF][iİ])"
+valid msgstr="[pP]rofile"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]roject)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-project"
+hint="Terminoloji: “project” → proje"
+valid msgstr="(?:[pP][rR][oO][jJ])"
+valid msgstr="[pP]roject"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]roxy)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-proxy"
+hint="Terminoloji: “proxy” → vekil"
+valid msgstr="(?:[vV][eE][kK][iİ])"
+valid msgstr="[pP]roxy"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[qQ]uality)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-quality"
+hint="Terminoloji: “quality” → kalite / nitelik"
+valid msgstr="(?:[kK][aA][lL][iİ][tT]|[nN][iİ][tT][eE][lL][iİ])"
+valid msgstr="[qQ]uality"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]andom)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-random"
+hint="Terminoloji: “random” → rastgele"
+valid msgstr="(?:[rR][aA][sS][tT][gG][eE][lL])"
+valid msgstr="[rR]andom"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]atio)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-ratio"
+hint="Terminoloji: “ratio” → oran"
+valid msgstr="(?:[oO][rR][aA][nN])"
+valid msgstr="[rR]atio"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]ead)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-read"
+hint="Terminoloji: “read” → oku"
+valid msgstr="(?:[oO][kK][uU])"
+valid msgstr="[rR]ead"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]eceive)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-receive"
+hint="Terminoloji: “receive” → al"
+valid msgstr="(?:[aA][lL])"
+valid msgstr="[rR]eceive"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]ecognition)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-recognition"
+hint="Terminoloji: “recognition” → tanıma"
+valid msgstr="(?:[tT][aA][nN][ıI][mM])"
+valid msgstr="[rR]ecognition"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]ecover)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-recover"
+hint="Terminoloji: “recover” → kurtar"
+valid msgstr="(?:[kK][uU][rR][tT][aA])"
+valid msgstr="[rR]ecover"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]eference)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-reference"
+hint="Terminoloji: “reference” → başvuru / kaynak"
+valid msgstr="(?:[bB][aA][şŞ][vV][uU][rR]|[kK][aA][yY][nN][aA])"
+valid msgstr="[rR]eference"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]emove)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-remove"
+hint="Terminoloji: “remove” → çıkar / kaldır / sil"
+valid msgstr="(?:[çÇ][ıI][kK][aA]|[kK][aA][lL][dD][ıI]|[sS][iİ][lL])"
+valid msgstr="[rR]emove"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]eset)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-reset"
+hint="Terminoloji: “reset” → sıfırla"
+valid msgstr="(?:[sS][ıI][fF][ıI][rR][lL]|[vV][aA][rR][sS][aA][yY][ıI][lL][aA][nN]|[gG][eE][rR][iİ])"
+valid msgstr="[rR]eset"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]esize)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-resize"
+hint="Terminoloji: “resize” → yeniden boyutlandır"
+valid msgstr="(?:[yY][eE][nN][iİ][dD][eE][nN]\ [bB][oO][yY][uU][tT][lL][aA][nN][dD][ıI]|[bB][oO][yY][uU][tT][lL][aA][nN][dD])"
+valid msgstr="[rR]esize"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]esource)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-resource"
+hint="Terminoloji: “resource” → özkaynak / kaynak"
+valid msgstr="(?:[öÖ][zZ][kK][aA][yY][nN][aA]|[kK][aA][yY][nN][aA])"
+valid msgstr="[rR]esource"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]etrieve)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-retrieve"
+hint="Terminoloji: “retrieve” → al"
+valid msgstr="(?:[aA][lL]|[gG][eE][tT][iİ][rR])"
+valid msgstr="[rR]etrieve"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]otate)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-rotate"
+hint="Terminoloji: “rotate” → çevir / döndür"
+valid msgstr="(?:[çÇ][eE][vV][iİ]|[dD][öÖ][nN][dD][üÜ])"
+valid msgstr="[rR]otate"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[rR]ow)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-row"
+hint="Terminoloji: “row” → satır / dizi"
+valid msgstr="(?:[sS][aA][tT][ıI]|[dD][iİ][zZ][iİ]|[sS][ıI][rR][aA])"
+valid msgstr="[rR]ow"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ample)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-sample"
+hint="Terminoloji: “sample” → örnek"
+valid msgstr="(?:[öÖ][rR][nN][eE])"
+valid msgstr="[sS]ample"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ave)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-save"
+hint="Terminoloji: “save” → kaydet"
+valid msgstr="(?:[kK][aA][yY][ıI][tT]|[kK][aA][yY][dD])"
+valid msgstr="[sS]ave"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]can)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-scan"
+hint="Terminoloji: “scan” → tara"
+valid msgstr="(?:[tT][aA][rR][aA])"
+valid msgstr="[sS]can"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]cheme)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-scheme"
+hint="Terminoloji: “scheme” → şema"
+valid msgstr="(?:[şŞ][eE][mM][aA])"
+valid msgstr="[sS]cheme"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]creen)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-screen"
+hint="Terminoloji: “screen” → ekran"
+valid msgstr="(?:[eE][kK][rR][aA])"
+valid msgstr="[sS]creen"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]croll)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-scroll"
+hint="Terminoloji: “scroll” → sar"
+valid msgstr="(?:[sS][aA][rR])"
+valid msgstr="[sS]croll"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]earch)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-search"
+hint="Terminoloji: “search” → ara"
+valid msgstr="(?:[aA][rR][aA])"
+valid msgstr="[sS]earch"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]elect)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-select"
+hint="Terminoloji: “select” → seç"
+valid msgstr="(?:[sS][eE][çÇ]|[sS][eE][cC]|[bB][eE][lL][iİ][rR][tT])"
+valid msgstr="[sS]elect"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]election)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-selection"
+hint="Terminoloji: “selection” → seçim"
+valid msgstr="(?:[sS][eE][çÇ][iİ])"
+valid msgstr="[sS]election"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]end)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-send"
+hint="Terminoloji: “send” → gönder"
+valid msgstr="(?:[gG][öÖ][nN][dD][eE])"
+valid msgstr="[sS]end"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ensor)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-sensor"
+hint="Terminoloji: “sensor” → algılayıcı"
+valid msgstr="(?:[aA][lL][gG][ıI][lL][aA][yY][ıI][cC])"
+valid msgstr="[sS]ensor"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ession)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-session"
+hint="Terminoloji: “session” → oturum"
+valid msgstr="(?:[oO][tT][uU][rR][uU])"
+valid msgstr="[sS]ession"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ettings)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-settings"
+hint="Terminoloji: “settings” → ayarlar"
+valid msgstr="(?:[aA][yY][aA][rR])"
+valid msgstr="[sS]ettings"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]hadow)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-shadow"
+hint="Terminoloji: “shadow” → gölge"
+valid msgstr="(?:[gG][öÖ][lL][gG])"
+valid msgstr="[sS]hadow"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]how)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-show"
+hint="Terminoloji: “show” → göster"
+valid msgstr="(?:[gG][öÖ][sS][tT][eE]|[gG][öÖ][rR][üÜ][nN])"
+valid msgstr="[sS]how"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ign)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-sign"
+hint="Terminoloji: “sign” → işaret / işaretle / imzala"
+valid msgstr="(?:[iİ][şŞ][aA][rR][eE]|[iİ][mM])"
+valid msgstr="[sS]ign"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+valid msgid="[sS]ign(?:ing|ed|s)?[ \-](?:in|on|up|out|off)\b"
+
+*msgid/(?<![A-Za-z])(?:[sS]ignal)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-signal"
+hint="Terminoloji: “signal” → sinyal"
+valid msgstr="(?:[sS][iİ][nN][yY][aA])"
+valid msgstr="[sS]ignal"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]lide)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-slide"
+hint="Terminoloji: “slide” → slayt / geçiş / kaydır"
+valid msgstr="(?:[sS][lL][aA][yY]|[gG][eE][çÇ][iİ]|[kK][aA][yY][dD][ıI])"
+valid msgstr="[sS]lide"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]oftware)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-software"
+hint="Terminoloji: “software” → yazılım"
+valid msgstr="(?:[yY][aA][zZ][ıI][lL][ıI])"
+valid msgstr="[sS]oftware"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ort)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-sort"
+hint="Terminoloji: “sort” → sırala"
+valid msgstr="(?:[sS][ıI][rR][aA][lL])"
+valid msgstr="[sS]ort"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ource)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-source"
+hint="Terminoloji: “source” → kaynak"
+valid msgstr="(?:[kK][aA][yY][nN][aA])"
+valid msgstr="[sS]ource"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]pecify)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-specify"
+hint="Terminoloji: “specify” → belirt"
+valid msgstr="(?:[bB][eE][lL][iİ][rR]|[gG][iİ][rR])"
+valid msgstr="[sS]pecify"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]peed)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-speed"
+hint="Terminoloji: “speed” → hız / hızlandır"
+valid msgstr="(?:[hH][ıI][zZ])"
+valid msgstr="[sS]peed"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]tandard)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-standard"
+hint="Terminoloji: “standard” → standart"
+valid msgstr="(?:[sS][tT][aA][nN][dD][aA][rR])"
+valid msgstr="[sS]tandard"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]tart)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-start"
+hint="Terminoloji: “start” → başlat"
+valid msgstr="(?:[bB][aA][şŞ][lL][aA])"
+valid msgstr="[sS]tart"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]top)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-stop"
+hint="Terminoloji: “stop” → dur / durdur"
+valid msgstr="(?:[dD][uU][rR]|[bB][ıI][rR][aA][kK]|[sS][oO][nN])"
+valid msgstr="[sS]top"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]tream)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-stream"
+hint="Terminoloji: “stream” → akış / yürütme"
+valid msgstr="(?:[aA][kK][ıI][şŞ]|[yY][üÜ][rR][üÜ][tT][mM])"
+valid msgstr="[sS]tream"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]tring)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-string"
+hint="Terminoloji: “string” → dizge"
+valid msgstr="(?:[dD][iİ][zZ][gG])"
+valid msgstr="[sS]tring"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ubtract)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-subtract"
+hint="Terminoloji: “subtract” → çıkar"
+valid msgstr="(?:[çÇ][ıI][kK][aA])"
+valid msgstr="[sS]ubtract"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]upport)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-support"
+hint="Terminoloji: “support” → destek"
+valid msgstr="(?:[dD][eE][sS][tT][eE])"
+valid msgstr="[sS]upport"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]urface)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-surface"
+hint="Terminoloji: “surface” → yüzey"
+valid msgstr="(?:[yY][üÜ][zZ][eE])"
+valid msgstr="[sS]urface"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ymbol)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-symbol"
+hint="Terminoloji: “symbol” → sembol"
+valid msgstr="(?:[sS][eE][mM][bB][oO])"
+valid msgstr="[sS]ymbol"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ystem)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-system"
+hint="Terminoloji: “system” → sistem"
+valid msgstr="(?:[sS][iİ][sS][tT][eE])"
+valid msgstr="[sS]ystem"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]ab)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-tab"
+hint="Terminoloji: “tab” → sekme"
+valid msgstr="(?:[sS][eE][kK][mM])"
+valid msgstr="[tT]ab"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]able)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-table"
+hint="Terminoloji: “table” → tablo"
+valid msgstr="(?:[tT][aA][bB][lL]|[mM][aA][sS][aA]|[tT][aA][hH][tT][aA])"
+valid msgstr="[tT]able"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]ag)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-tag"
+hint="Terminoloji: “tag” → etiket / künye"
+valid msgstr="(?:[eE][tT][iİ][kK][eE]|[kK][üÜ][nN][yY])"
+valid msgstr="[tT]ag"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]arget)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-target"
+hint="Terminoloji: “target” → hedef"
+valid msgstr="(?:[hH][eE][dD][eE])"
+valid msgstr="[tT]arget"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]emplate)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-template"
+hint="Terminoloji: “template” → şablon"
+valid msgstr="(?:[şŞ][aA][bB][lL][oO])"
+valid msgstr="[tT]emplate"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]emporary)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-temporary"
+hint="Terminoloji: “temporary” → geçici"
+valid msgstr="(?:[gG][eE][çÇ][iİ][cC])"
+valid msgstr="[tT]emporary"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]exture)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-texture"
+hint="Terminoloji: “texture” → doku"
+valid msgstr="(?:[dD][oO][kK][uU])"
+valid msgstr="[tT]exture"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]ool)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-tool"
+hint="Terminoloji: “tool” → araç"
+valid msgstr="(?:[aA][rR][aA][çÇ]|[aA][rR][aA][cC])"
+valid msgstr="[tT]ool"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]race)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-trace"
+hint="Terminoloji: “trace” → iz"
+valid msgstr="(?:[iİ][zZ])"
+valid msgstr="[tT]race"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]rack)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-track"
+hint="Terminoloji: “track” → iz / parça"
+valid msgstr="(?:[iİ][zZ]|[pP][aA][rR][çÇ])"
+valid msgstr="[tT]rack"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[tT]rash)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-trash"
+hint="Terminoloji: “trash” → çöp"
+valid msgstr="(?:[çÇ][öÖ][pP]|[çÇ][öÖ][bB])"
+valid msgstr="[tT]rash"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[uU]ndo)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-undo"
+hint="Terminoloji: “undo” → geri al"
+valid msgstr="(?:[gG][eE][rR][iİ]\ [aA])"
+valid msgstr="[uU]ndo"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[uU]nknown)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-unknown"
+hint="Terminoloji: “unknown” → bilinmeyen / bilinmiyor"
+valid msgstr="(?:[bB][iİ][lL][iİ][nN][mM][eE][yY][eE]|[bB][iİ][lL][iİ][nN][mM][iİ][yY][oO])"
+valid msgstr="[uU]nknown"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[uU]nsupported)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-unsupported"
+hint="Terminoloji: “unsupported” → desteklenmeyen / desteklenmiyor"
+valid msgstr="(?:[dD][eE][sS][tT][eE][kK][lL][eE][nN][mM][eE][yY][eE]|[dD][eE][sS][tT][eE][kK][lL][eE][nN][mM][iİ][yY][oO])"
+valid msgstr="[uU]nsupported"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[uU]pdate)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-update"
+hint="Terminoloji: “update” → güncelle"
+valid msgstr="(?:[gG][üÜ][nN][cC][eE][lL][lL])"
+valid msgstr="[uU]pdate"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[uU]sage)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-usage"
+hint="Terminoloji: “usage” → kullanım"
+valid msgstr="(?:[kK][uU][lL][lL][aA][nN][ıI])"
+valid msgstr="[uU]sage"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]alid)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-valid"
+hint="Terminoloji: “valid” → geçerli"
+valid msgstr="(?:[gG][eE][çÇ][eE][rR][lL])"
+valid msgstr="[vV]alid"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]alue)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-value"
+hint="Terminoloji: “value” → değer"
+valid msgstr="(?:[dD][eE][ğĞ][eE])"
+valid msgstr="[vV]alue"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]ariable)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-variable"
+hint="Terminoloji: “variable” → değişken"
+valid msgstr="(?:[dD][eE][ğĞ][iİ][şŞ][kK][eE])"
+valid msgstr="[vV]ariable"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]ector)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-vector"
+hint="Terminoloji: “vector” → vektör"
+valid msgstr="(?:[vV][eE][kK][tT][öÖ])"
+valid msgstr="[vV]ector"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]ersion)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-version"
+hint="Terminoloji: “version” → sürüm"
+valid msgstr="(?:[sS][üÜ][rR][üÜ])"
+valid msgstr="[vV]ersion"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]ideo)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-video"
+hint="Terminoloji: “video” → video"
+valid msgstr="(?:[vV][iİ][dD][eE])"
+valid msgstr="[vV]ideo"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[vV]iew)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-view"
+hint="Terminoloji: “view” → görünüm / görüntüle"
+valid msgstr="(?:[gG][öÖ][rR][üÜ][nN][üÜ]|[gG][öÖ][rR][üÜ][nN][tT][üÜ][lL]|[gG][öÖ][sS][tT][eE][rR]|[bB][aA][kK])"
+valid msgstr="[vV]iew"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[wW]arn)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-warn"
+hint="Terminoloji: “warn” → uyar"
+valid msgstr="(?:[uU][yY][aA][rR])"
+valid msgstr="[wW]arn"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[gG]esture)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-gesture"
+hint="Terminoloji: “gesture” → hareket"
+valid msgstr="(?:[hH][aA][rR][eE][kK][eE])"
+valid msgstr="[gG]esture"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]elected)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-selected"
+hint="Terminoloji: “selected” → seçili"
+valid msgstr="(?:[sS][eE][çÇ])"
+valid msgstr="[sS]elected"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]dit)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-edit"
+hint="Terminoloji: “edit” → düzen / düzenle"
+valid msgstr="(?:[dD][üÜ][zZ][eE])"
+valid msgstr="[eE]dit"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[lL]uminance)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-luminance"
+hint="Terminoloji: “luminance” → aydınlık"
+valid msgstr="(?:[aA][yY][dD][ıI][nN][lL][ıI])"
+valid msgstr="[lL]uminance"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]nnotation)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-annotation"
+hint="Terminoloji: “annotation” → ek açıklama"
+valid msgstr="(?:[eE][kK]\ [aA][çÇ][ıI][kK][lL][aA][mM]|[aA][çÇ][ıI][kK][lL][aA])"
+valid msgstr="[aA]nnotation"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]ubtitle)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-subtitle"
+hint="Terminoloji: “subtitle” → alt yazı"
+valid msgstr="(?:[aA][lL][tT]\ [yY][aA][zZ])"
+valid msgstr="[sS]ubtitle"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[aA]rray)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-array"
+hint="Terminoloji: “array” → dizi"
+valid msgstr="(?:[dD][iİ][zZ][iİ])"
+valid msgstr="[aA]rray"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[pP]erformance)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-performance"
+hint="Terminoloji: “performance” → başarım"
+valid msgstr="(?:[bB][aA][şŞ][aA][rR][ıI])"
+valid msgstr="[pP]erformance"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[sS]pectrum)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-spectrum"
+hint="Terminoloji: “spectrum” → tayf"
+valid msgstr="(?:[tT][aA][yY][fF])"
+valid msgstr="[sS]pectrum"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"
+
+*msgid/(?<![A-Za-z])(?:[eE]nvironment\s+[vV]ariable)(?:s|es|ed|ing|d)?(?![A-Za-z])/
+id="tr-term-environment-variable"
+hint="Terminoloji: “environment variable” → ortam değişkeni"
+valid msgstr="(?:[oO][rR][tT][aA][mM]\ [dD][eE][ğĞ][iİ][şŞ][kK][eE][nN])"
+valid msgstr="[eE]nvironment\s+[vV]ariable"
+valid msgid="(?s)^.{61}"
+valid ctx="TRANSLATORS$"

@@ -1,0 +1,12 @@
+# Common filters for Turkish (tr), pulled into the rule files with include.
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+#
+# (No .rules extension on purpose, so that Pology does not take it for a rule file.)
+# Tags, entities, URLs and accelerator markers are removed from the text the
+# rules see. Placeholders (%1, %n) are deliberately KEPT.
+
+addFilterRegex match="<[^>]*>" repl=" " on="pmsgid,pmsgstr" handle="tags"
+addFilterRegex match="&(?:[A-Za-z][\w.-]*|#\d+|#x[0-9A-Fa-f]+);" repl=" " on="pmsgid,pmsgstr" handle="ents"
+addFilterRegex match="(?:https?|ftp|file|mailto):\S+" repl=" " on="pmsgid,pmsgstr" handle="urls"
+addFilterRegex match="&(?=\w)" repl="" on="pmsgid,pmsgstr" handle="accel"

@@ -1,0 +1,100 @@
+# Typography rules for Turkish (tr), based on the KDE Turkish localization guide.
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+#
+# Note: Python's i flag makes the Turkish i/ı/İ/I match each other, so no rule
+# uses flags; patterns are case-sensitive.
+
+include file="filter.include"
+
+# --- Apostrophes and quotation marks ----------------------------------------
+
+# A quote that merely closes after a placeholder ('%1') is not a suffix, and "%100’e" is a percentage.
+*msgstr/(?:%L?\d+|%n|\{\w+\})['’][^\W\d_]+/
+id="tr-placeholder-apostrophe"
+hint="Yer tutucuya ek getirilmez; cümleyi ek gerektirmeyecek biçimde kurun (örn. “Aç: %1”)."
+valid msgid="\d\s?%(?![\w%])"
+
+*msgstr/\x22/
+id="tr-straight-double-quote"
+hint="Düz çift tırnak yerine “ ” kullanın."
+# Release notes and the like left in English.
+valid msgstr="\b(?:the|and|with|now)\b"
+valid ctx="^Query$|@info:shell"
+# Formulas, JSON and code: the straight quote is syntax there, not punctuation.
+valid msgid='\w\(\s*"|;\s*"|"\s*;|[{\[]\s*"|=\s*"|%_\w+\('
+# Inch sign.
+valid msgstr='\d"'
+
+*msgstr/(?<![\w’])'[^'\n]{1,30}'(?![\w’])/
+id="tr-straight-single-quote"
+hint="Düz tek tırnak yerine ‘ ’ kullanın."
+valid msgid="--\w+[= ]'"
+# Release notes and the like left in English.
+valid msgstr="\b(?:the|and|with|now)\b"
+valid msgstr="“[^”]*'[^”]*”"
+valid ctx="@info:shell"
+
+*msgstr/(?<=[^\W\d_])'(?=[^\W\d_])/
+id="tr-straight-apostrophe"
+hint="Ek ayırmak için düz kesme işareti yerine ’ (U+2019) kullanın (Krita’yı)."
+valid ctx="Keywords$"
+valid msgid="font-family:'" msgstr="^(?:[^']|'[^'<>]*';)*$"
+# Release notes and the like left in English.
+valid msgstr="\b(?:the|and|with|now)\b"
+valid msgid="\w'\w" msgstr="^[ -~]*$"
+valid ctx="@info:shell"
+
+*msgstr/`[^`']*'|''|«|»|„/
+id="tr-legacy-quotes"
+hint="Eski/yabancı tırnak biçimi: Türkçede “ ” ve ‘ ’ kullanılır."
+# f''(x), '' as an empty argument, shell backticks: kept from the source.
+valid msgid="''|`|«|»|„"
+
+# --- Ellipsis ---------------------------------------------------------------
+
+*msgstr/\.\.\./
+id="tr-three-dots"
+hint="Üç nokta yerine tek karakterlik … (U+2026) kullanın."
+valid ctx="@info:shell"
+
+# --- Percent sign -----------------------------------------------------------
+# In Turkish the percent sign precedes the number, and a U+200B (zero width space)
+# is inserted so that it does not clash with a placeholder (%1): %<U+200B>100, %<U+200B>%1.
+
+*msgid/\d+\s?%(?![\w%])/
+id="tr-percent-zwsp-missing"
+hint="Özgün metinde yüzde var: çeviride % işareti ile rakam/yer tutucu arasına U+200B konmalı."
+valid msgstr="%\u200b"
+valid msgstr="^[^%]*$"
+valid msgid="[A-Z]\(.*\d%"
+
+*msgstr/(?<![%\w\u200b])%\d+/
+id="tr-percent-placeholder-clash"
+hint="“%50” gerçek yer tutucu gibi okunur; % ile rakam arasına U+200B koyun."
+valid msgid="%\d"
+
+*msgstr/%\u200b\d/
+id="tr-percent-zwsp-spurious"
+hint="Özgün metinde yüzde yok; U+200B gerçek yer tutucuyu bozabilir."
+valid msgid="\d+\s?%(?![\w%])"
+
+*msgstr/\d\s?%(?![\w%])/
+id="tr-percent-position"
+hint="Türkçede yüzde işareti rakamdan önce gelir (%<U+200B>50), “50%” değil."
+# Spreadsheet formulas.
+valid msgid="[A-Z]\(.*\d%"
+
+*msgstr/(?<![\w%])%\s+\d/
+id="tr-percent-space"
+hint="Yüzde işareti ile rakam arasında boşluk olmaz; U+200B kullanın."
+
+# --- Keyboard accelerators --------------------------------------------------------
+# Team rule: an accelerator (the letter after "&") must be one of the 26 standard Latin
+# letters (A-Z). Whether Alt+<key> works depends on the keyboard layout, and only the
+# ASCII letters exist on every layout; letters such as ç ğ ı İ ö ş ü do not.
+# "&&" (a literal ampersand), entities (&amp;) and digits are not touched.
+*msgstr/(?<!&)&(?=[^\W\d_])(?![A-Za-z])/
+id="tr-accelerator-non-ascii"
+hint="Hızlandırıcı yalnızca 26 standart Latin harfinden biri (A–Z) olmalı; Türkçe harfli (ç, ğ, ı, İ, ö, ş, ü) hızlandırıcı kullanmayın."
+removeFilter handle="accel"

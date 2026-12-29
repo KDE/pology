@@ -1,0 +1,109 @@
+# KDE HIG "Text and labels" (https://develop.kde.org/hig/text_and_labels/)
+# rules: case and special characters by context marker.
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+#
+# Scope note: the case check applies only to messages that carry a KUIT context marker (@action:button,
+# @info:tooltip, ...). Most Kdenlive/Krita messages have no context marker,
+# so their case cannot be checked.
+#
+# HIG items not applied to Turkish: serial comma (Oxford comma), joining two
+# items with "&" ("Giriş ve Çıkış"), avoiding "you", the word "Delete".
+
+include file="filter.include"
+
+# --- Case by context --------------------------------------------------------
+
+*hook name="tr:checks/hig-title-case-by-context" on="msgstr"
+id="tr-hig-title-case"
+hint="HIG: düğme, menü öğesi, pencere/sekme/grup/sütun başlığı Başlık Düzeninde yazılır."
+clearFilters
+
+*hook name="tr:checks/hig-sentence-case-by-context" on="msgstr"
+id="tr-hig-sentence-case"
+hint="HIG: ipucu, durum iletisi, yer tutucu, onay kutusu/radyo düğmesi/açılır kutu öğesi ve denetim etiketi Cümle Düzeninde yazılır."
+clearFilters
+
+*hook name="tr:checks/hig-placeholder-ellipsis" on="msgstr"
+id="tr-hig-placeholder-ellipsis"
+hint="HIG: yer tutucu metni “…” ile bitmez; “…” düğme/menüde “ek girdi gerekir” anlamına gelir."
+clearFilters
+
+# --- Symbols (HIG: Symbols) -------------------------------------------------
+
+*msgstr/->/
+id="tr-hig-arrow"
+hint="HIG: “->” yerine → (U+2192) kullanın."
+
+*msgstr/(?<![\w.])(?!0x)\d+\s?x\s?\d+(?![\w])/
+id="tr-hig-dimension-sign"
+hint="HIG: boyutlarda “x” yerine × (U+00D7) kullanın: 1920 × 1080."
+
+*msgstr/(?<![\w.])(?!0x)\d+(?:[.,]\d+)?x(?![\w])/
+id="tr-hig-multiplier-sign"
+hint="HIG: çarpanlarda “x” yerine × kullanın: 2×."
+# Version families and standards, not multipliers.
+valid msgid="802\.1x|Windows 9x|\b0\.\dx\b|\b0x"
+
+*msgstr/(?<![\w.\-–—−\x2f])-\d/
+id="tr-hig-minus-sign"
+hint="HIG: eksi işareti için - yerine − (U+2212) kullanın: −1."
+valid msgid="(?<![\w.\-–—−\x2f])-\d"
+
+*msgstr/(?<=\S) - (?=\S)/
+id="tr-hig-spaced-hyphen"
+hint="HIG: söz arası tire için “ - ” yerine boşluklu em tire kullanın: “ — ”."
+valid msgid="(?<=\S) - (?=\S)"
+
+*msgstr/(?<=\S) ?-- ?(?=\S)/
+id="tr-hig-double-hyphen"
+hint="HIG: “--” yerine em tire (—) kullanın."
+valid msgid="--"
+
+# An aside is set as "word —aside— word": the dashes touch the aside, not the words around it.
+# Brackets and quotes before the dash and punctuation after it are therefore fine.
+*msgstr/[^\s(\[“‘]—[^\s.,;:!?…)\]”’]/
+id="tr-hig-em-dash-spacing"
+hint="Em tire iki yanındaki sözcüğe birden bitişmez; ara söz şöyle yazılır: “sözcük —ara söz— sözcük”."
+
+*msgstr/\b(?:19|20)\d{2}-(?:19|20)\d{2}\b/
+id="tr-hig-year-range"
+hint="HIG: tarih aralıklarında - yerine en tire (–) kullanın: 2020–2024."
+
+*msgstr/\([CcRr]\)|\bTM\b/
+id="tr-hig-legal-symbols"
+hint="HIG: (C), (R), TM yerine ©, ®, ™ kullanın."
+# (R) as a shortcut key, (c) as a list item.
+valid ctx="shortcut"
+valid msgid="\([ABDabd]\)|\w \(R\)$"
+
+# --- Units and fonts --------------------------------------------------------
+
+# Team rule (on top of the HIG principle of a space in "200 ms"): between a number/placeholder and
+# a unit symbol or temperature there is a NON-BREAKING SPACE (U+00A0): "%1 MB", "20 °C".
+# A normal space can leave the number at the end of a line, away from its unit, and with
+# placeholders the translator cannot see where the line will break. Scope: unit SYMBOLS,
+# point (pnt) and °C/°F. Out of scope: %, angles (90°), units written as words (5 saniye).
+*msgstr/(?<![\w.])(?:\d+(?:[.,]\d+)?|%L?\d+|%n|\{\w+\})(?:[ \u202f\u2009]?(?:[kKMGT]i?B|ms|msec|sec|px|pnt|[Dd][Pp][Ii]|[Pp][Pp][Ii]|[kMG]?Hz|[Ff][Pp][Ss]|[kM]bps|[Bb][Pp][Pp]|[Rr][Pp][Mm]|mm|cm|km|kg|MP|mAh|sn|dk|°C|°F)(?:\x2f(?:s|sn|dk|h|min))?(?![\w\x2f])|[ \u202f\u2009]B(?!\w)(?!\s+[A-Za-zÇĞİÖŞÜçğıöşü]))/
+id="tr-unit-nbsp"
+hint="Sayı/yer tutucu ile birim (veya °C/°F) arasında bölünmeyen boşluk (U+00A0) kullanın: “%1 MB”, “20 °C”."
+
+# Point: in Turkish "pnt" (the counterpart of the HIG's "10pt"): "10 pnt" (U+00A0). No plural suffix.
+*msgstr/(?<![\w.])(?:\d+(?:[.,]\d+)?|%L?\d+|%n|\{\w+\})[ \u00a0\u202f\u2009]?(?:pts?|pnts)(?![\w])/
+id="tr-point-unit"
+hint="Punto birimi “pnt” yazılır ve çoğullanmaz: “10 pnt” (araya U+00A0), “10pt”/“10 pts” değil."
+# LaTeX options.
+valid msgid="\\\\\w+[\[{]"
+
+*msgstr/\b[A-ZÇĞİÖŞÜ][\w-]*(?: [A-ZÇĞİÖŞÜ][\w-]*)*[ \u00a0]\d+(?:[.,]\d+)?[ \u00a0]?(?:pnt|pt)\b/
+id="tr-hig-font-order"
+hint="HIG: yazı tipinde punto yazı tipi adından önce gelir: “10 pnt Noto Sans”."
+
+# --- Acronyms ---------------------------------------------------------------
+# Concepts formed from the initial letters of an expression are written in ALL CAPS (URL, DPI, PPI,
+# FPS, PDF, PNG ...). Time/unit abbreviations (sn, dk, ms, px, cm) are not covered.
+# Quoted text (commands/parameters) and the content of file-name and command elements is exempt.
+*hook name="tr:checks/acronym-uppercase" on="msgstr"
+id="tr-acronym-uppercase"
+hint="Baş harflerden oluşan kısaltmalar tamamen büyük harfle yazılır: URL, DPI, PPI, FPS, PDF."
+clearFilters

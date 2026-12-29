@@ -1,0 +1,60 @@
+# Format rules that compare the translation with the source.
+# Author : KDE Türkçe Yerelleştirme Ekibi <kde-l10n-tr@kde.org>
+# License: GPLv3 or later
+#
+# Deliberate style: the team ADDS ":" to labels and "…" to progress messages, so
+# only the LOSS of the source's mark in the TRANSLATION is reported.
+
+include file="filter.include"
+
+*msgid/:\s*(?:<\x2f\w+>\s*)*$/
+id="tr-trailing-colon"
+hint="Özgün metin “:” ile bitiyor; çeviri de “:” ile bitmeli."
+clearFilters
+valid msgstr=":\s*(?:</\w+>\s*)*$"
+valid ctx="^@info (?:replace|with) as in"
+# KRunner syntax: ":q:" stands for the query.
+valid msgid=":q:"
+
+*msgid/(?:…|\.\.\.)\s*(?:<\x2f\w+>\s*)*$/
+id="tr-trailing-ellipsis"
+hint="Özgün metin “…” ile bitiyor; çeviri de “…” ile bitmeli."
+clearFilters
+# "..." is reported by tr-three-dots; a rewrite as a full sentence is fine.
+valid msgstr="(?:…|[.!?])\s*(?:</\w+>\s*)*$"
+
+*msgid/\?\s*(?:<\x2f\w+>\s*)*$/
+id="tr-trailing-question"
+hint="Özgün metin soru; çeviride “?” korunmalı (bilinçli yeniden ifadeyse: # skip-rule: tr-trailing-question)."
+clearFilters
+valid msgstr="[?.]\s*(?:</\w+>\s*)*$"
+# Titles are worded as an action in Turkish: "Resize Image?" -> "Görseli Yeniden Boyutlandır".
+valid ctx="@title"
+
+*msgid/[:,]\s+$/
+id="tr-trailing-space"
+hint="Özgün metin “:” / “,” + boşlukla bitiyor (değerin başına eklenir); çevirideki son boşluk korunmalı."
+clearFilters
+valid msgstr="\s$"
+
+*msgstr/(?<=\S)  +(?=\S)/
+id="tr-double-space"
+hint="Sözcükler arasında çift boşluk."
+clearFilters
+valid msgid="(?<=\S)  +(?=\S)"
+
+*msgstr/<(?:b|i|u|em|strong|shortcut|filename|command|emphasis|code|tt|kbd|a|guilabel|guibutton|guimenu|guimenuitem|application|link|keycap|literal|userinput|interface|icode|small|big|span|font)\b[^>]*(?<!\x2f)>\s+\S|\S\s+<\x2f(?:b|i|u|em|strong|shortcut|filename|command|emphasis|code|tt|kbd|a|guilabel|guibutton|guimenu|guimenuitem|application|link|keycap|literal|userinput|interface|icode|small|big|span|font)>/
+id="tr-space-inside-tag"
+hint="Biçim etiketinin hemen içinde boşluk var (<b> Metin </b>); boşluğu etiketin dışına alın."
+clearFilters
+valid msgid="<(?:b|i|u|em|strong|shortcut|filename|command|emphasis|code|tt|kbd|a|guilabel|guibutton|guimenu|guimenuitem|application|link|keycap|literal|userinput|interface|icode|small|big|span|font)\b[^>]*(?<!\x2f)>\s+\S|\S\s+</(?:b|i|u|em|strong|shortcut|filename|command|emphasis|code|tt|kbd|a|guilabel|guibutton|guimenu|guimenuitem|application|link|keycap|literal|userinput|interface|icode|small|big|span|font)>"
+
+*hook name="tr:checks/plural-after-numeral" on="msgstr"
+id="tr-plural-after-numeral"
+hint="Sayıdan sonra ad tekil olmalı."
+clearFilters
+
+*hook name="tr:checks/initial-case-lowered" on="msgstr"
+id="tr-initial-case"
+hint="Özgün metin büyük harfle başlıyor, çeviri küçükle başlıyor."
+clearFilters
